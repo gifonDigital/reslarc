@@ -42,7 +42,7 @@ const GroupsHero = ({ activeSubSite }: HeroSectionProps) => {
         />
       </AnimatePresence>
 
-      <div className="relative max-w-4xl px-4 pb-32 ml-20 pt-20 lg:px-8 lg:pb-40 lg:pt-28">
+      <div className="relative max-w-4xl px-4 pb-32 md:ml-20 ml-0 pt-20 lg:px-8 lg:pb-40 lg:pt-28">
         <AnimatePresence mode="wait">
           <motion.div
             key={activeSubSite || "default"}

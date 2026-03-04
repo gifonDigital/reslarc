@@ -48,14 +48,14 @@ const HeroSection = () => {
             <div className="mt-8 flex items-center justify-center gap-4">
               <Button
                 size="lg"
-                className="rounded-full bg-yellow-500 px-8 text-white font-semibold shadow-lg hover:bg-yellow-500/90"
+                className="rounded-full bg-yellow-500 px-8 text-white font-semibold shadow-lg hover:bg-yellow-600"
               >
                 Explore Platform
               </Button>
               <Button
                 variant="ghost"
                 size="lg"
-                className="group rounded-full border border-yellow-500/30 px-6 font-semibold text-yellow-500 hover:bg-yellow-500/10 hover:text-yellow-500"
+                className="group rounded-full border border-yellow-500 px-6 font-semibold text-yellow-500 hover:bg-yellow-500/40 hover:text-yellow-600"
               >
                 Learn More
                 <ChevronRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />

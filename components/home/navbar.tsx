@@ -58,7 +58,7 @@ const Navbar = () => {
             >
               <Link
                 href={`/${item.label.toLowerCase().replace(/ /g, "-")}`}
-                className="flex items-center gap-1 px-4 py-2 text-sm text-foreground/70 hover:text-foreground hover:bg-secondary transition-colors rounded-md"
+                className="flex items-center gap-1 px-4 py-2 text-sm text-foreground/70 hover:text-white hover:bg-yellow-500 transition-colors rounded-md"
               >
                 {item.label}
                 {hasChildren(item) && (
@@ -68,12 +68,12 @@ const Navbar = () => {
 
               {hasChildren(item) && openDropdown === item.label && (
                 <div className="absolute top-full left-0 pt-1 z-50">
-                  <div className="bg-background border border-border rounded-md shadow-lg py-1 min-w-45">
+                  <div className="bg-white border border-border rounded-md shadow-lg py-1 min-w-45">
                     {item.children.map((child) => (
                       <Link
                         key={child}
                         href={`/${child.toLowerCase().replace(/ /g, "-")}`}
-                        className="block px-4 py-2 text-sm text-foreground/70 hover:text-foreground hover:bg-secondary transition-colors"
+                        className="block px-4 py-2 text-sm text-foreground/70 hover:bg-yellow-500 hover:text-white transition-colors"
                       >
                         {child}
                       </Link>

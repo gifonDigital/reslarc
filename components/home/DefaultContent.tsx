@@ -9,7 +9,7 @@ const DefaultContent = () => (
         <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground">
           Our Ecosystem
         </p>
-        <h2 className="mt-2 font-['Sora'] text-3xl font-bold text-foreground md:text-4xl">
+        <h2 className="mt-2 font-[cooper] text-3xl font-bold text-foreground md:text-4xl">
           Five platforms. One mission.
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
@@ -22,7 +22,7 @@ const DefaultContent = () => (
         {subsites.map((sub) => (
           <Card
             key={sub.name}
-            className="group h-full border-border/50 bg-card transition-all hover:-translate-y-1 hover:shadow-lg"
+            className="group h-full border-border/50 bg-card bg-white transition-all hover:-translate-y-1 hover:shadow-lg"
           >
             <CardContent className="p-6">
               <div className="mb-4 flex items-center gap-3">
@@ -33,7 +33,7 @@ const DefaultContent = () => (
                   {sub.icon}
                 </div>
                 <div>
-                  <h3 className="font-['Sora'] text-base font-semibold text-foreground">
+                  <h3 className="font-[cooper] text-base font-semibold text-foreground">
                     {sub.name}
                   </h3>
                   <p className="text-xs text-muted-foreground">{sub.tagline}</p>
@@ -70,7 +70,7 @@ const DefaultContent = () => (
           { value: "35", label: "Countries" },
         ].map((stat) => (
           <div key={stat.label} className="text-center">
-            <p className="text-3xl font-bold text-foreground md:text-4xl">
+            <p className="text-3xl font-[cooper] font-bold text-foreground md:text-4xl">
               {stat.value}
             </p>
             <p className="mt-1 text-sm text-muted-foreground">{stat.label}</p>
