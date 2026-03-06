@@ -101,25 +101,7 @@ const About = () => {
             </div>
           </div>
 
-          <div id="vision" className="items-center pt-20">
-            <div>
-              <span className="text-2xl font-[cooper] text-yellow-500 font-semibold tracking-[0.2em] uppercas mb-3 block">
-                Why RESLARC
-              </span>
-              <div className="space-y-4 text-muted-foreground font-body text-justify leading-relaxed">
-                <ol className="list-disc list-inside font-semibold space-y-2">
-                  <li>31+ years institutional evolution</li>
-                  <li> Multidisciplinary expertise </li>
-                  <li> Integrated geospatial & AI capabilities </li>
-                  <li> Policy solutions </li>
-                  <li> Strong training and capacity building framework </li>
-                  <li>
-                    Proven leadership in subnational and national GEOINT advocacy
-                  </li>
-                </ol>
-              </div>
-            </div>
-          </div>
+
 
           <div id="core-values"></div>
         </div>
