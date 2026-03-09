@@ -11,7 +11,7 @@ const navItems = [
     children: [],
   },
   {
-    label: "Groups",
+    label: "Group",
     children: [],
   },
   {
@@ -25,6 +25,10 @@ const navItems = [
   {
     label: "News",
     children: ["Events", "Media Resources", "Gallery"],
+  },
+  {
+    label: "Services",
+    children: [],
   },
 ]
 

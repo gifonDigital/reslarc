@@ -7,8 +7,11 @@ export interface SubSite {
   icon: string
   features: { title: string; description: string; icon: string }[]
   navLinks: string[]
-  heroGradient: string
   heroColor: string
+  // Add these new optional fields:
+  projects?: { title: string; status: string; description: string }[]
+  gallery?: { id: string; url: string; caption: string }[]
+  reports?: { title: string; date: string; size: string }[]
 }
 
 export const subsites: SubSite[] = [
@@ -17,7 +20,7 @@ export const subsites: SubSite[] = [
     name: "Tiger Centre",
     tagline: "Research & Conservation",
     description:
-      "Driving impactful wildlife conservation through cutting-edge research, multimedia documentation, and transparent impact reporting.",
+      "RESLARC Tiger Centre uses cutting edge tools and access to industry leading satellite imagery, robust human geography and a robust collect of datasets covering the entire Nigeria nation.",
     color: "hsl(25 90% 50%)",
     icon: "🐯",
     features: [
@@ -46,15 +49,57 @@ export const subsites: SubSite[] = [
     ],
     navLinks: ["Overview", "Projects", "Gallery", "Reports"],
     heroColor: "bg-black",
-    heroGradient:
-      "linear-gradient(135deg, hsl(25 90% 50% / 0.9), hsl(35 85% 55% / 0.8))",
+    // NEW DATA added here:
+    projects: [
+      {
+        title: "Project Ranthambore",
+        status: "Active",
+        description:
+          "Monitoring the increasing population density in sector 4 using AI-powered camera traps.",
+      },
+      {
+        title: "Corridor Restoration",
+        status: "Planning",
+        description:
+          "Mapping safe transit routes between isolated forest reserves to promote genetic diversity.",
+      },
+    ],
+    gallery: [
+      {
+        id: "img1",
+        url: "https://images.unsplash.com/photo-1549471013-3364d7220b75?w=500&q=80",
+        caption: "Bengal Tiger spotted at dawn.",
+      },
+      {
+        id: "img2",
+        url: "https://images.unsplash.com/photo-1615829337586-304b5006dcc6?w=500&q=80",
+        caption: "Cub playing in the long grass.",
+      },
+      {
+        id: "img3",
+        url: "https://images.unsplash.com/photo-1506161838645-3642eaeb3b76?w=500&q=80",
+        caption: "Monitoring station setup.",
+      },
+    ],
+    reports: [
+      {
+        title: "2025 Annual Population Census",
+        date: "Jan 2026",
+        size: "2.4 MB PDF",
+      },
+      {
+        title: "Human-Wildlife Conflict Mitigation",
+        date: "Nov 2025",
+        size: "1.1 MB PDF",
+      },
+    ],
   },
   {
     id: "academy",
     name: "Academy",
     tagline: "Education & Training",
     description:
-      "Empowering the next generation of researchers and conservationists through world-class training programs and certifications.",
+      "RESLARC Academy is the unit that is responsible for delivering world-class Human Capacity Development in all our areas of Business and Service Industry.",
     color: "hsl(220 75% 50%)",
     icon: "🎓",
     features: [
@@ -81,15 +126,13 @@ export const subsites: SubSite[] = [
     ],
     navLinks: ["Overview", "Courses", "Certifications", "Workshops"],
     heroColor: "bg-black",
-    heroGradient:
-      "linear-gradient(135deg, hsl(220 75% 50% / 0.9), hsl(240 65% 55% / 0.8))",
   },
   {
     id: "cast-mp",
     name: "Cast-MP",
     tagline: "Policy & Management",
     description:
-      "Centralizing policy frameworks, stakeholder engagement, and institutional knowledge for informed decision-making.",
+      "RESLARC Cast-MP is RESLARC Centre for Advanced Spatial Technologies & Mapping. This is the geospatial and map production arm of RESLARC.",
     color: "hsl(280 60% 50%)",
     icon: "📋",
     features: [
@@ -116,15 +159,13 @@ export const subsites: SubSite[] = [
     ],
     navLinks: ["Overview", "Documents", "Publications", "Partners"],
     heroColor: "bg-black",
-    heroGradient:
-      "linear-gradient(135deg, hsl(280 60% 50% / 0.9), hsl(300 55% 55% / 0.8))",
   },
   {
     id: "data-lab",
     name: "Data Lab",
     tagline: "Analytics & Technology",
     description:
-      "Transforming raw data into actionable intelligence through interactive dashboards, advanced analytics, and open APIs.",
+      "RESLARC Data Lab was established with a mission to help Nigeria maximize value from data and lead our nation to a data powered future.",
     color: "hsl(190 80% 42%)",
     icon: "📊",
     features: [
@@ -151,15 +192,13 @@ export const subsites: SubSite[] = [
     ],
     navLinks: ["Overview", "Dashboards", "APIs", "Tools"],
     heroColor: "bg-black",
-    heroGradient:
-      "linear-gradient(135deg, hsl(190 80% 42% / 0.9), hsl(200 75% 48% / 0.8))",
   },
   {
     id: "bio-eco",
     name: "Bio-Eco",
     tagline: "Biological & Ecological Research",
     description:
-      "Advancing our understanding of ecosystems through comprehensive species databases, field studies, and environmental monitoring.",
+      "Information LOADING....",
     color: "hsl(145 65% 38%)",
     icon: "🌿",
     features: [
@@ -186,7 +225,137 @@ export const subsites: SubSite[] = [
     ],
     navLinks: ["Overview", "Species", "Field Studies", "Monitoring"],
     heroColor: "bg-black",
-    heroGradient:
-      "linear-gradient(135deg, hsl(145 65% 38% / 0.9), hsl(160 60% 42% / 0.8))",
-  },
+},
+  {
+    id: "Cyber-Int",
+    name: "Cyber-Int",
+    tagline: "RESLARC'S Cyber-Int",
+    description:
+      "Cyber Intelligence is the knowledge that allows you to prevent or mitigate cyber-attacks by studying the threat data and provide information on adversaries.",
+    color: "hsl(145 65% 38%)",
+    icon: "🌿",
+    features: [
+      {
+        title: "Species Databases",
+        description: "Comprehensive biodiversity catalogues and taxonomies.",
+        icon: "🦋",
+      },
+      {
+        title: "Field Study Logs",
+        description: "Digital fieldwork documentation and collaboration.",
+        icon: "📝",
+      },
+      {
+        title: "Environmental Monitoring",
+        description: "Sensor data, climate tracking, and habitat health.",
+        icon: "🌍",
+      },
+      {
+        title: "Research Publications",
+        description: "Peer-reviewed findings and open-access journals.",
+        icon: "📰",
+      },
+    ],
+    navLinks: ["Overview", "Species", "Field Studies", "Monitoring"],
+    heroColor: "bg-black",
+},
+  {
+    id: "SpeedTechnologies",
+    name: "SpeedTechnologies",
+    tagline: "RESLARC'S  SpeedTechnologies",
+    description:
+      "RESLARC Speed Technologies is the Research and Development of RESLARC whose mission is to harness advanced technologies to provide indigenous solutions to Nigeria's technical challenges.",
+    color: "hsl(145 65% 38%)",
+    icon: "🌿",
+    features: [
+      {
+        title: "Species Databases",
+        description: "Comprehensive biodiversity catalogues and taxonomies.",
+        icon: "🦋",
+      },
+      {
+        title: "Field Study Logs",
+        description: "Digital fieldwork documentation and collaboration.",
+        icon: "📝",
+      },
+      {
+        title: "Environmental Monitoring",
+        description: "Sensor data, climate tracking, and habitat health.",
+        icon: "🌍",
+      },
+      {
+        title: "Research Publications",
+        description: "Peer-reviewed findings and open-access journals.",
+        icon: "📰",
+      },
+    ],
+    navLinks: ["Overview", "Species", "Field Studies", "Monitoring"],
+    heroColor: "bg-black",
+},
+  {
+    id: "Global Trade",
+    name: "Global Trade",
+    tagline: "RESLARC'S Global Trade",
+    description:
+      "Information LOADING....",
+    color: "hsl(145 65% 38%)",
+    icon: "🌿",
+    features: [
+      {
+        title: "Species Databases",
+        description: "Comprehensive biodiversity catalogues and taxonomies.",
+        icon: "🦋",
+      },
+      {
+        title: "Field Study Logs",
+        description: "Digital fieldwork documentation and collaboration.",
+        icon: "📝",
+      },
+      {
+        title: "Environmental Monitoring",
+        description: "Sensor data, climate tracking, and habitat health.",
+        icon: "🌍",
+      },
+      {
+        title: "Research Publications",
+        description: "Peer-reviewed findings and open-access journals.",
+        icon: "📰",
+      },
+    ],
+    navLinks: ["Overview", "Species", "Field Studies", "Monitoring"],
+    heroColor: "bg-black",
+},
+  {
+    id: "Energy",
+    name: "Energy",
+    tagline: "RESLARC'S Energy",
+    description:
+      "Information LOADING....",
+    color: "hsl(145 65% 38%)",
+    icon: "🌿",
+    features: [
+      {
+        title: "Species Databases",
+        description: "Comprehensive biodiversity catalogues and taxonomies.",
+        icon: "🦋",
+      },
+      {
+        title: "Field Study Logs",
+        description: "Digital fieldwork documentation and collaboration.",
+        icon: "📝",
+      },
+      {
+        title: "Environmental Monitoring",
+        description: "Sensor data, climate tracking, and habitat health.",
+        icon: "🌍",
+      },
+      {
+        title: "Research Publications",
+        description: "Peer-reviewed findings and open-access journals.",
+        icon: "📰",
+      },
+    ],
+    navLinks: ["Overview", "Species", "Field Studies", "Monitoring"],
+    heroColor: "bg-black",
+},
 ]

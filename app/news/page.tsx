@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { ChevronRight } from "lucide-react"
 
-const About = () => {
+const NewsPage = () => {
   return (
     <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-yellow-500">
       {/* Background */}
@@ -40,4 +40,4 @@ const About = () => {
   )
 }
 
-export default About
+export default NewsPage

@@ -1,7 +1,7 @@
 "use client"
 import { motion, AnimatePresence } from "framer-motion"
 
-const About = () => {
+const ProjectsPage = () => {
   return (
     <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-yellow-500">
       {/* Background */}
@@ -37,4 +37,4 @@ const About = () => {
   )
 }
 
-export default About
+export default ProjectsPage

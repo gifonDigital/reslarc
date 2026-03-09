@@ -9,8 +9,9 @@ interface HeroSectionProps {
 
 const defaultHero = {
   tagline: "RESLARC - Remote Sensing and Land Resources Consultant",
-  title: "RESLARC GROUPS",
-  description: "RESLARC houses a wide number of subsidiaries",
+  title: "RESLARC GROUP",
+  description:
+    "RESLARC Group Nigeria is a conglomerate of companies specializing in Geospatial, Geosciences, Information Technology Management, Environmental and Human Capacity Building.",
   // gradient:
   //   "linear-gradient(135deg, hsl(160 70% 36% / 0.85), hsl(220 75% 50% / 0.7))",
   color: "rgb(234 179 8 / var(--tw-bg-opacity, 1))",

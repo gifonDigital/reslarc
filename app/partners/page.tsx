@@ -1,7 +1,7 @@
 "use client"
 import { motion, AnimatePresence } from "framer-motion"
 
-const About = () => {
+const PartnersPage = () => {
   return (
     <div>
       <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-yellow-500">
@@ -29,7 +29,7 @@ const About = () => {
                 RESLARC - Remote Sensing and Land Resources Consultant
               </p>
               <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-white  md:text-5xl lg:text-6xl">
-                RESLARC's Partnerships
+                RESLARC Partnership
               </h1>
             </motion.div>
           </AnimatePresence>
@@ -41,7 +41,7 @@ const About = () => {
           <div id="vision" className="items-center">
             <div>
               <span className="text-2xl font-[cooper] text-yellow-500 font-semibold tracking-[0.2em] uppercas mb-3 block">
-                Strategic Partnerships
+                Strategic Partnership
               </span>
               <div className="space-y-4 text-muted-foreground font-body text-justify leading-relaxed">
                 <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-mauve-500">
@@ -64,4 +64,4 @@ const About = () => {
   )
 }
 
-export default About
+export default PartnersPage

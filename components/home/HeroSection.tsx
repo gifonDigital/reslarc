@@ -2,16 +2,6 @@ import { motion, AnimatePresence } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { ChevronRight } from "lucide-react"
 
-const defaultHero = {
-  tagline: "RESLARC DIGITAL ECOSYSTEM",
-  title: "Innovation. Research. Impact.",
-  description:
-    "A unified digital platform powering conservation, education, policy, analytics, and ecological research across the globe.",
-  // gradient:
-  //   "linear-gradient(135deg, hsl(160 70% 36% / 0.85), hsl(220 75% 50% / 0.7))",
-  color: "rgb(234 179 8 / var(--tw-bg-opacity, 1))",
-}
-
 const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden bg-white">
@@ -35,15 +25,14 @@ const HeroSection = () => {
             transition={{ duration: 0.4 }}
             className="mx-auto max-w-3xl text-center"
           >
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-yellow-500/70">
-              RESLARC DIGITAL ECOSYSTEM
+            <p className="mb-4 text-sm font-semibold italic tracking-[0.2em] text-blue-800">
+              .....Pioneering Nigeria GEOINT Gateway
             </p>
             <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-yellow-500 md:text-5xl lg:text-6xl">
-              Innovation. Research. Impact.
+              Innovate. Collaborate. Lead
             </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-yellow-500/80">
-              A unified digital platform powering conservation, education,
-              policy, analytics, and ecological research across the globe.
+            <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed bg- text-yellow-500/80">
+              RESLARC is Nigeria's Geospatial Warehouse, Pioneering Nigeria GEOINT.
             </p>
             <div className="mt-8 flex items-center justify-center gap-4">
               <Button

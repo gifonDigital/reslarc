@@ -8,9 +8,9 @@ interface FloatingNavProps {
 
 const FloatingNav = ({ activeSubSite, onSubSiteChange }: FloatingNavProps) => {
   return (
-    <div className="relative z-20 -mt-8 top-0 px-4 pb-4">
+    <div className="relative z-20 -mt-12 top-0 px-4 mb-8">
       <div className="mx-auto max-w-4xl">
-        <div className="flex items-stretch overflow-x-auto bg-white rounded-full bg-card ring-1 ring-border/50 no-scrollbar">
+        <div className="flex items-stretch overflow-x-auto scrollbar-hide bg-white rounded-full bg-card ring-1 ring-border/50">
           {subsites.map((sub) => {
             const isActive = activeSubSite === sub.id
             return (

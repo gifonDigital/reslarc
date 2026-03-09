@@ -7,14 +7,14 @@ const DefaultContent = () => (
     <section className="mx-auto max-w-7xl px-4  py-16 lg:px-8">
       <div className="mb-12 text-center">
         <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground">
-          Our Ecosystem
+          RESLARC GROUP
         </p>
         <h2 className="mt-2 font-[cooper] text-3xl font-bold text-foreground md:text-4xl">
-          Five platforms. One mission.
+          The One-Stop-Shop
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-          Each platform within RESLARC is purpose-built to serve a critical
-          function in our research and conservation ecosystem.
+          for GEOINT, GEOSPATIAL, GEOSCIENCES, INFORNATION SECURITY, INFORMATION
+          TECHNOLOGY, ENVIRONMENTAL and MANAGEMENT DEVELOPMENT
         </p>
       </div>
 
