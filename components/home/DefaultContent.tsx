@@ -62,7 +62,7 @@ const DefaultContent = () => (
       </div>
 
       {/* Stats */}
-      <div className="mt-20 grid grid-cols-2 gap-8 rounded-2xl bg-gray-200/50 p-8 md:grid-cols-4 md:p-12">
+      {/* <div className="mt-20 grid grid-cols-2 gap-8 rounded-2xl bg-gray-200/50 p-8 md:grid-cols-4 md:p-12">
         {[
           { value: "50+", label: "Active Projects" },
           { value: "12K", label: "Data Points" },
@@ -76,7 +76,7 @@ const DefaultContent = () => (
             <p className="mt-1 text-sm text-muted-foreground">{stat.label}</p>
           </div>
         ))}
-      </div>
+      </div> */}
     </section>
   </div>
 )
