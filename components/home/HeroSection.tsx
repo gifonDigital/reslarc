@@ -1,10 +1,13 @@
 import { motion, AnimatePresence } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { ChevronRight } from "lucide-react"
+import Image from "next/image"
+import RESLARC3d from "../../public/logo/3dR.png"
+import submark3d from "../../public/logo/submark.png"
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-white">
+    <section className="relative min-h-screen flex items-center overflow-hidden bg-reslarc-blue">
       {/* Background */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -25,28 +28,29 @@ const HeroSection = () => {
             transition={{ duration: 0.4 }}
             className="mx-auto max-w-3xl text-center"
           >
-            <p className="mb-4 text-sm font-semibold italic tracking-[0.2em] text-blue-800">
-              .....Pioneering Nigeria GEOINT Gateway
+            <div className="flex items-center flex-col">
+              <Image src={submark3d} alt="icon" className="lg:h-auto lg:w-36 h-16 w-40 pb-8" />
+              <Image src={RESLARC3d} alt="icon" className="lg:h-auto lg:w-[50vw] h-16 w-40" />
+            </div>
+            <p className="mx-auto max-w-2xl text-lg tracking-widest leading-relaxed bg- text-white/80">
+              (Remote Sensing and Land Resources Consultant)
             </p>
-            <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-yellow-500 md:text-5xl lg:text-6xl">
-              Innovate. Collaborate. Lead
+            <h1 className="text-lg mt-6 font-bold leading-tight tracking-wide text-white">
+              Innovate. Collaborate. Lead.
             </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed bg- text-yellow-500/80">
-              RESLARC is Nigeria's Geospatial Warehouse, Pioneering Nigeria GEOINT.
-            </p>
             <div className="mt-8 flex items-center justify-center gap-4">
               <Button
                 size="lg"
-                className="rounded-full bg-yellow-500 px-8 text-white font-semibold shadow-lg hover:bg-yellow-600"
+                className="rounded-full bg-reslarc-gold px-8 text-white font-semibold shadow-lg hover:bg-yellow-600"
               >
                 Explore Platform
               </Button>
               <Button
                 variant="ghost"
                 size="lg"
-                className="group rounded-full border border-yellow-500 px-6 font-semibold text-yellow-500 hover:bg-yellow-500/40 hover:text-yellow-600"
+                className="group rounded-full border border-white px-6 font-semibold text-white hover:bg-white hover:text-reslarc-blue transition-colors"
               >
-                Learn More
+                Sign up for our Newsletter
                 <ChevronRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </div>
