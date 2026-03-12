@@ -6,7 +6,7 @@ import { ChevronRight } from "lucide-react"
 
 const NewsPage = () => {
   return (
-    <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-yellow-500">
+    <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-reslarc-blue">
       {/* Background */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -30,7 +30,7 @@ const NewsPage = () => {
             <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-white/70">
               RESLARC - Remote Sensing and Land Resources Consultant
             </p>
-            <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-white  md:text-5xl lg:text-6xl">
+            <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-reslarc-gold  md:text-5xl lg:text-6xl">
               RESLARC News
             </h1>
           </motion.div>

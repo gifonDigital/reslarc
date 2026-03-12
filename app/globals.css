@@ -91,8 +91,13 @@
 } */
 
 @theme inline {
+  /* Map your dynamic :root variables */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  /* Define your custom static brand colors here */
+  --color-reslarc-gold: #d4af37;
+  --color-reslarc-blue: #2060df;
 }
 
 /* @media (prefers-color-scheme: dark) {

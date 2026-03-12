@@ -3,7 +3,7 @@ import Image from "next/image"
 import Logo from "@/public/logo/head.svg"
 
 const Footer = () => (
-  <footer className="border-t border-border bg-muted/30">
+  <footer className="border-t border-border bg-reslarc-blue">
     <div className="mx-auto max-w-7xl px-4 py-12 lg:px-8">
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-6">
         {/* Brand */}
@@ -15,7 +15,7 @@ const Footer = () => (
               className="lg:h-12 lg:w-48 h-16 w-40"
             />
           </div>
-          <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-white">
             A unified digital ecosystem driving innovation, research, and
             conservation across the globe.
           </p>
@@ -23,7 +23,7 @@ const Footer = () => (
 
         {/* Platforms */}
         <div>
-          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-white">
             Groups
           </h4>
           <ul className="space-y-2">
@@ -31,7 +31,7 @@ const Footer = () => (
               <li key={s.id}>
                 <a
                   href="#"
-                  className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-sm text-white transition-colors hover:text-foreground"
                 >
                   {s.name}
                 </a>
@@ -42,7 +42,7 @@ const Footer = () => (
 
         {/* Resources */}
         <div>
-          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-white">
             Resources
           </h4>
           <ul className="space-y-2">
@@ -55,7 +55,7 @@ const Footer = () => (
               <li key={l}>
                 <a
                   href="#"
-                  className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-sm text-white transition-colors hover:text-foreground"
                 >
                   {l}
                 </a>
@@ -66,7 +66,7 @@ const Footer = () => (
 
         {/* Organization */}
         <div>
-          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-white">
             Organization
           </h4>
           <ul className="space-y-2">
@@ -74,7 +74,7 @@ const Footer = () => (
               <li key={l}>
                 <a
                   href="#"
-                  className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-sm text-white transition-colors hover:text-foreground"
                 >
                   {l}
                 </a>
@@ -85,7 +85,7 @@ const Footer = () => (
 
         {/* Legal */}
         <div>
-          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+          <h4 className="mb-3 text-xs font-bold uppercase tracking-wider text-white">
             Legal
           </h4>
           <ul className="space-y-2">
@@ -93,7 +93,7 @@ const Footer = () => (
               <li key={l}>
                 <a
                   href="#"
-                  className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-sm text-white transition-colors hover:text-foreground"
                 >
                   {l}
                 </a>
@@ -103,7 +103,7 @@ const Footer = () => (
         </div>
       </div>
 
-      <div className="mt-10 border-t border-border pt-6 text-center text-xs text-muted-foreground">
+      <div className="mt-10 border-t border-border pt-6 text-center text-xs text-white">
         © {new Date().getFullYear()} RESLARC. All rights reserved.
       </div>
     </div>

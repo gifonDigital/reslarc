@@ -39,13 +39,10 @@ const Navbar = () => {
   const hasChildren = (item: (typeof navItems)[0]) => item.children.length > 0
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/70 backdrop-blur-sm border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-border">
       <div className="container mx-auto flex items-center justify-between h-16 px-4 lg:px-8">
         {/* Logo */}
         <Link href="/" className="flex">
-          {/* <span className="font-[cooper] text-lg font-bold tracking-tight text-foreground">
-            RESLARC
-          </span> */}
           <Image src={Logo} alt="icon" className="lg:h-12 lg:w-48 h-16 w-40" />
         </Link>
 
@@ -62,7 +59,7 @@ const Navbar = () => {
             >
               <Link
                 href={`/${item.label.toLowerCase().replace(/ /g, "-")}`}
-                className="flex items-center gap-1 px-4 py-2 text-sm text-foreground/70 hover:text-white hover:bg-yellow-500 transition-colors rounded-md"
+                className="flex items-center gap-1 px-4 py-2 font-bold uppercase text-sm text-reslarc-gold hover:text-white hover:bg-reslarc-gold transition-colors rounded-md"
               >
                 {item.label}
                 {hasChildren(item) && (
@@ -77,7 +74,7 @@ const Navbar = () => {
                       <Link
                         key={child}
                         href={`/${child.toLowerCase().replace(/ /g, "-")}`}
-                        className="block px-4 py-2 text-sm text-foreground/70 hover:bg-yellow-500 hover:text-white transition-colors"
+                        className="block px-4 py-2 text-sm uppercase text-reslarc-gold hover:bg-reslarc-gold hover:text-white transition-colors"
                       >
                         {child}
                       </Link>

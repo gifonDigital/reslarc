@@ -3,7 +3,7 @@ import { subsites } from "@/data/subsites"
 import { div } from "framer-motion/client"
 
 const DefaultContent = () => (
-  <div className="bg-yellow-500">
+  <div className="bg-white">
     <section className="mx-auto max-w-7xl px-4  py-16 lg:px-8">
       <div className="mb-12 text-center">
         <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground">
