@@ -2,67 +2,88 @@
 import { motion, AnimatePresence } from "framer-motion"
 import Link from "next/link"
 import {
-  Shield,
-  HardHat,
   ArrowRight,
   Map,
-  Waves,
   Satellite,
   SatelliteDish,
-  CloudLightning,
+  BrickWallShieldIcon,
+  DatabaseZap,
+  School2
 } from "lucide-react"
 
 const sectors = [
   {
     icon: Satellite,
-    title: "Satellite Imagery Analysis",
-    points: ["High-resolution imagery interpretation and change detection"],
+    title: "Geospatial Intelligence (GEOINT)",
+    points: [
+      "Satellite imagery exploitation and analysis",
+      "Intelligence mapping and visualization",
+      "Situational awareness systems",
+      "Data fusion and intelligence analysis",
+      "Operational geospatial decision support",
+    ],
     link: "/infrastructure-support/energy-power",
   },
   {
     icon: SatelliteDish,
-    title: "Remote Sensing & GIS",
-    points: ["Spatial data acquisition, processing, and advanced analytics."],
+    title: "Earth Observation & Remote Sensing",
+    points: [
+      "Satellite data acquisition and processing",
+      "Environmental monitoring",
+      "Land use and land cover analysis",
+      "Disaster monitoring and response",
+    ],
     link: "/infrastructure-support/dams-waterways",
   },
   {
-    icon: Shield,
-    title: "Security & Defence Intelligence Support",
-    points: ["Threat mapping, terrain analysis, operational support mapping."],
+    icon: DatabaseZap,
+    title: "Aerial Mapping & Spatial Data Acquisition",
+    points: [
+      "Aerial surveys and mapping",
+      "Topographic mapping",
+      "Digital elevation modeling",
+      "Geospatial database development",
+    ],
     link: "/infrastructure-support/transportation-systems",
   },
   {
-    icon: HardHat,
-    title: "Mining & Resource Intelligence",
+    icon: Map,
+    title: "Environmental Intelligence",
     points: [
-      "Illegal mining detection, resource mapping, environmental impact analysis.",
+      "Environmental impact assessment",
+      "Ecological monitoring",
+      "Climate and natural resource analysis",
+      "Environmental policy support",
     ],
     link: "/infrastructure-support/communications-it",
   },
   {
-    icon: Map,
-    title: "Land Administration Reform",
-    points: ["Digital cadastral mapping and GIS based revenue systems."],
+    icon: BrickWallShieldIcon,
+    title: "Geospatial Data Analytics",
+    points: [
+      "Big data spatial analytics",
+      "Artificial intelligence applications in geospatial analysis",
+      "Predictive modelling and spatial forecasting",
+    ],
     link: "/infrastructure-support/defense-industrial-base",
   },
   {
-    icon: Waves,
-    title: "Disaster Risk Reduction",
-    points: ["Flood modeling, early warning systems, damage assessment."],
+    icon: School2,
+    title: "GEOINT Capacity Development",
+    points: [
+      "Professional training programs",
+      "Intelligence analysis training",
+      "Remote sensing training",
+      "Geospatial systems development training",
+    ],
     link: "/infrastructure-support/healthcare-public-health",
-  },
-  {
-    icon: CloudLightning,
-    title: "Infrastructure Asset Monitoring",
-    points: ["Pipeline, power grid, road, and bridge monitoring systems.s"],
-    link: "/infrastructure-support/emergency-services",
   },
 ]
 
 const ServicesPage = () => {
   return (
     <div>
-      <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-yellow-500">
+      <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-reslarc-blue">
         {/* Background */}
         <AnimatePresence mode="wait">
           <motion.div
@@ -86,14 +107,26 @@ const ServicesPage = () => {
               <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-white/70">
                 RESLARC - Remote Sensing and Land Resources Consultant
               </p>
-              <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-white  md:text-5xl lg:text-6xl">
+              <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-reslarc-gold  md:text-5xl lg:text-6xl">
                 RESLARC Services
               </h1>
             </motion.div>
           </AnimatePresence>
         </div>
       </section>
-      <div className="">
+        
+        {/* Sectors Grid */}
+        <div className="container mx-auto px-4 lg:px-8 pt-12 flex flex-col items-center justify-center">
+          <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
+            RESLARC's STRATEGIC CAPABILITIES
+          </span>
+          <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
+            <p>
+              RESLARC provides a comprehensive range of capabilities across the geospatial intelligence and spatial technologies spectrum.
+            </p>
+          </div>
+        </div>
+
         {/* Sectors Grid */}
         <section className="py-12 lg:py-16">
           <div className="container mx-auto px-4 lg:px-8">
@@ -104,21 +137,37 @@ const ServicesPage = () => {
                   className="group p-6 border border-border rounded-4xl hover:border-primary/30 transition-colors flex flex-col"
                 >
                   <sector.icon
-                    className="w-8 h-8 text-yellow-500 mb-4"
+                    className="w-8 h-8 text-reslarc-blue mb-4"
                     strokeWidth={1.5}
                   />
-                  <h2 className="font-[cooper] text-xl font-semibold text-foreground mb-3">
+                  <h3 className="font-[cooper] text-lg font-semibold text-foreground mb-3">
                     {sector.title}
-                  </h2>
-                  <h3 className="mb-6 text-base text-muted-foreground font-body leading-relaxed flex gap-2">
-                    {sector.points}
                   </h3>
+                  <ul className="space-y-2 mb-6 flex-1">
+                    {sector.points.map((point, i) => (
+                      <li
+                        key={i}
+                        className="text-sm text-muted-foreground font-body leading-relaxed flex gap-2"
+                      >
+                        <span className="text-primary mt-1 shrink-0">•</span>
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {sector.link && (
+                    <Link
+                      href={sector.link}
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline font-body"
+                    >
+                      Learn More <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>
           </div>
         </section>
-      </div>
+
     </div>
   )
 }
