@@ -1,13 +1,15 @@
 "use client"
 
 import { motion, AnimatePresence } from "framer-motion"
-import { Button } from "@/components/ui/button"
-import { ChevronRight } from "lucide-react"
+import { ArrowRight } from "lucide-react"
+import Link from "next/link"
+import Image from "next/image"
+import Logo from "../../public/logo/submark.png"
 
 const About = () => {
   return (
     <div>
-      <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-yellow-500">
+      <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-reslarc-blue">
         {/* Background */}
         <AnimatePresence mode="wait">
           <motion.div
@@ -31,7 +33,7 @@ const About = () => {
               <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-white/70">
                 RESLARC - Remote Sensing and Land Resources Consultant
               </p>
-              <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-white  md:text-5xl lg:text-6xl">
+              <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-reslarc-gold  md:text-5xl lg:text-6xl">
                 About RESLARC
               </h1>
             </motion.div>
@@ -42,68 +44,275 @@ const About = () => {
       {/* Sypnosis */}
       <section className="py-12 lg:py-16">
         <div className="container mx-auto px-4 lg:px-8 flex flex-col items-center justify-center">
-          <span className="text-lg font-[cooper] text-yellow-500 font-semibold tracking-[0.2em] uppercase mb-3 block">
+          <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
             Our Story
           </span>
           <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
+              Founded in January 1995, RESLARC is a pioneering Nigerian
+              organization specializing in Geospatial Technologies, Earth
+              Observation, Geospatial Intelligence (GEOINT), Environmental
+              Intelligence, and Advanced Spatial Analytics. Over the past three
+              decades, RESLARC has developed extensive technical expertise in
+              the application of geospatial technologies to support national
+              security, environmental management, infrastructure development,
+              governance, and strategic decision making. <br /> <br />
+              From its early beginnings in environmental management and
+              geospatial mapping, RESLARC has evolved into a leading indigenous
+              GEOINT capability developer in West Africa, providing advanced
+              services in:
+              <ol className="list-disc list-inside pt-2 space-y-1">
+                <li>Geospatial Intelligence (GEOINT)</li>
+                <li>Satellite Imagery Analysis</li>
+                <li>Aerial Mapping</li>
+                <li>Environmental Intelligence</li>
+                <li>Geospatial Data Analytics</li>
+                <li>Geophysical Sciences</li>
+                <li>Spatial Decision Support Systems</li>
+              </ol>
+              <br />
+              RESLARC has played a pioneering role in introducing and
+              institutionalizing Geospatial Intelligence within Nigeria’s
+              defence and intelligence ecosystem, particularly since 2010. The
+              organization has successfully conceptualized, designed, and
+              operationalized GEOINT infrastructures and Geospatial Intelligence
+              Data Analysis Centres for several strategic national institutions.
+              These infrastructures continue to support intelligence operations,
+              surveillance, situational awareness, mission planning, and
+              national decision-making processes.
+              <br />
+              <br />
+              In addition to operational services, RESLARC also serves as a
+              major training and capacity development institution through the
+              RESLARC Academy, located in Asokoro District, Abuja, where
+              specialized professional training programs in Geospatial
+              Intelligence, satellite imagery analysis, geospatial technologies,
+              and intelligence applications are delivered to professionals from
+              Nigeria’s defence, intelligence, and security agencies. <br />{" "}
+              <br /> Today, RESLARC has evolved into a diversified group of
+              specialized companies, providing a one stop platform for
+              geospatial intelligence solutions, environmental intelligence,
+              advanced mapping, cyber intelligence, and strategic technology
+              services. <br />
+            <Link
+              href="/group"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-reslarc-blue hover:underline font-body"
+            >
+              Learn more about RESLARC GROUP{" "}
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+        </div>
+
+        {/* Divider */}
+        <div className="container mx-auto px-4 lg:px-32 py-12 lg:py-16">
+          <div className="border-t border-border" />
+        </div>
+
+        <div className="container mx-auto px-4 lg:px-8 flex flex-col items-center justify-center">
+          <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
+            Our Vision
+          </span>
+          <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
             <p>
-              Founded in 1995, RESLARC emerged from a vision to build Africa’s
-              most advanced geospatial intelligence and spatial innovation
-              institution. From mapping and remote sensing foundations, RESLARC
-              has evolved into a multi subsidiary group delivering high level
-              GEOINT, AI powered analytics, environmental intelligence, cyber
-              intelligence, and advanced spatial technologies. Today, RESLARC
-              stands at the intersection of technology, security, governance,
-              and sustainable development.
+              To become Africa’s leading center of excellence in Environmental
+              Services, Geospatial Intelligence, Earth Observation, and Spatial
+              Technologies, supporting national security, sustainable
+              development, and technological innovation across Africa.
             </p>
           </div>
         </div>
-      </section>
 
-      {/* Divider */}
-      <div className="container mx-auto px-4 lg:px-8">
-        <div className="border-t border-border" />
-      </div>
+        {/* Divider */}
+        <div className="container mx-auto px-4 lg:px-32 py-12 lg:py-16">
+          <div className="border-t border-border" />
+        </div>
 
-      {/* Article */}
-      <section className="py-12 lg:py-16">
-        <div className="container mx-auto px-4 lg:px-8">
-          <div id="#aim" className="items-center">
-            <div>
-              <span className="text-2xl font-[cooper] text-yellow-500 font-semibold tracking-[0.2em] uppercase mb-3 block">
-                Our Vision
-              </span>
-              <div className="space-y-4 text-muted-foreground font-body text-justify leading-relaxed">
-                <p>
-                  To become Africa’s foremost centre for geospatial intelligence
-                  and advanced spatial innovation, shaping secure, resilient,
-                  and data-driven societies.
-                </p>
-              </div>
-            </div>
+        <div className="container mx-auto px-4 lg:px-8 flex flex-col items-center justify-center">
+          <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
+            Our Mission
+          </span>
+          <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
+            <p>
+              To develop and deploy advanced geospatial intelligence solutions,
+              mapping technologies, environmental intelligence systems, and
+              professional capacity development programs that support national
+              security, governance, infrastructure development, and economic
+              growth in Nigeria and across Africa.
+            </p>
           </div>
+        </div>
 
-          <div id="objectives"></div>
+        {/* Divider */}
+        <div className="container mx-auto px-4 lg:px-32 py-12 lg:py-16">
+          <div className="border-t border-border" />
+        </div>
 
-          <div id="mission" className="items-center pt-20">
-            <div>
-              <span className="text-2xl font-[cooper] text-yellow-500 font-semibold tracking-[0.2em] uppercase mb-3 block">
-                Our Mission
-              </span>
-              <div className="space-y-4 text-muted-foreground font-body text-justify leading-relaxed">
-                <p>
-                  To deliver actionable geospatial intelligence, advanced
-                  analytics, and spatial technologies that enhance security,
-                  governance, economic growth, and environmental sustainability
-                  at the SPEED OF NEED.
-                </p>
-              </div>
-            </div>
+        <div className="container mx-auto px-4 lg:px-8 flex flex-col items-center justify-center">
+          <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
+            FOUNDER’S FORWARD
+          </span>
+          <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
+            {/* <Image src={Logo} alt="icon" className="lg:h-12 lg:w-48 h-16 w-40" /> */}
+            <p>
+              When I founded RESLARC in 1995, it was with a simple but bold
+              vision: to develop indigenous expertise in geospatial sciences and
+              environmental intelligence at a time when such capabilities were
+              almost entirely dependent on foreign institutions. What started as
+              a modest ambition has since grown into a national mission—to
+              ensure that Nigeria, and Africa as a whole, lead in Geospatial
+              Intelligence (GEOINT), Earth Observation technologies, and spatial
+              decision support systems.
+              <br /> <br />
+              Over the past three decades, RESLARC has transformed Nigeria’s
+              approach to geospatial intelligence, pioneering the introduction
+              of GEOINT into our defence and intelligence architecture. Through
+              our efforts, geospatial intelligence has become recognized as one
+              of the most powerful tools for understanding complex environments,
+              guiding operational planning, strengthening national security,
+              supporting governance, and informing strategic decision-making at
+              the highest levels.
+              <br /> <br />
+              Our journey has been defined by persistence, innovation, and
+              strategic collaboration. By partnering with national institutions,
+              we have established operational GEOINT centres across key defence
+              and intelligence agencies, including the Nigerian Army
+              Intelligence Corps, Defence Intelligence Agency, Nigerian Air
+              Force, Defence Space Administration, and the Independent National
+              Electoral Commission. These centres have redefined how Nigeria
+              collects, analyzes, and applies spatial information, creating
+              capabilities that were previously unavailable in the country.
+              <br /> <br />
+              Since 2009, RESLARC has led Nigerian officers and professionals to
+              global GEOINT platforms, including DGI London and the USGIF GEOINT
+              Symposium. These engagements have exposed our personnel to cutting
+              edge technologies, international best practices, and operational
+              methodologies, ensuring that Nigeria not only keeps pace with
+              global developments but becomes a reference point for GEOINT in
+              Africa. Hundreds of officers have now returned with skills,
+              insights, and networks that strengthen the operational capacity of
+              our national security architecture.
+              <br /> <br />
+              RESLARC is more than a technology provider. We are builders of
+              national capability, combining infrastructure, systems, human
+              capital, and operational expertise to deliver integrated
+              geospatial intelligence solutions. Through our RESLARC Academy, we
+              continue to train the next generation of GEOINT specialists,
+              ensuring that the country maintains a critical mass of indigenous
+              experts capable of addressing national security, infrastructure
+              protection, environmental challenges, and strategic development
+              planning. <br /> <br />
+              Today, geospatial intelligence is no longer optional; it is a
+              strategic imperative for Nigeria. RESLARC’s continued commitment
+              to indigenous innovation, capacity development, and technological
+              sovereignty ensures that the country can independently collect,
+              analyze, and operationalize spatial data to meet the demands of
+              national security, economic growth, and sustainable development.
+              As we look to the future, RESLARC remains steadfast in its mission
+              to expand Nigeria’s and Africa’s leadership in GEOINT, to build
+              resilient and technologically sovereign national systems, and to
+              ensure that spatial intelligence continues to be a decisive tool
+              for national decision-making. The journey is ongoing, but the
+              vision remains clear: a Nigeria that leads Africa, and Africa that
+              thrives through geospatial intelligence. <br /> <br />
+              Dr. AA Usman
+              <br />
+              Founder & Chief Executive Officer
+              <br />
+              RESLARC Group
+            </p>
           </div>
+        </div>
 
+        {/* Divider */}
+        <div className="container mx-auto px-4 lg:px-32 py-12 lg:py-16">
+          <div className="border-t border-border" />
+        </div>
 
-
-          <div id="core-values"></div>
+        <div className="container mx-auto px-4 lg:px-8 flex flex-col items-center justify-center">
+          <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
+            RESLARC CORE VALUES
+          </span>
+          <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
+              To develop and deploy advanced geospatial intelligence solutions,
+              mapping technologies, environmental intelligence systems, and
+              professional capacity development programs that support national
+              security, governance, infrastructure development, and economic
+              growth in Nigeria and across Africa.
+              <ol className="list-disc list-inside pt-2 space-y-3">
+                <li>
+                  <span className="font-semibold">
+                    Excellence{"     "}
+                    <span className="font-light italic">
+                      “Setting the Standard in Geospatial Intelligence”
+                    </span>
+                  </span>
+                  <br />
+                  We pursue world-class professionalism, technical mastery, and
+                  operational precision, ensuring every project meets the
+                  highest standards.
+                </li>
+                <li>
+                  <span className="font-semibold">
+                    Integrity{"     "}
+                    <span className="font-light italic">
+                      “Trust Through Transparency”
+                    </span>
+                  </span>
+                  <br />
+                  We act with uncompromising ethics, accountability, and
+                  transparency, earning the confidence of national institutions
+                  and partners.
+                </li>
+                <li>
+                  <span className="font-semibold">
+                    Innovation{"     "}
+                    <span className="font-light italic">
+                      “Pioneering Tomorrow’s Solutions”
+                    </span>
+                  </span>
+                  <br />
+                  We continuously explore advanced technologies and creative
+                  analytical approaches, pushing the boundaries of GEOINT and
+                  spatial sciences.
+                </li>
+                <li>
+                  <span className="font-semibold">
+                    National Service{"      "}
+                    <span className="font-light italic">
+                      “Serving the Nation, Securing the Future”
+                    </span>
+                  </span>
+                  <br />
+                  We dedicate our expertise to strengthening Nigeria’s security,
+                  governance, and sustainable development, making geospatial
+                  intelligence a strategic national asset.
+                </li>
+                <li>
+                  <span className="font-semibold">
+                    Collaboration{"     "}
+                    <span className="font-light italic">
+                      “Partnerships That Amplify Impact”
+                    </span>
+                  </span>
+                  <br />
+                  We cultivate synergistic relationships with government,
+                  academia, industry, and international organizations to
+                  maximize GEOINT effectiveness.
+                </li>
+                <li>
+                  <span className="font-semibold">
+                    Capacity Development{"     "}
+                    <span className="font-light italic">
+                      “Building Indigenous Expertise”
+                    </span>
+                  </span>
+                  <br />
+                  We invest in training, mentorship, and knowledge transfer,
+                  creating a critical mass of skilled geospatial intelligence
+                  professionals across Nigeria and Africa.
+                </li>
+              </ol>
+          </div>
         </div>
       </section>
     </div>
