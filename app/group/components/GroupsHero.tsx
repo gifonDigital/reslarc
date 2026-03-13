@@ -11,7 +11,7 @@ const defaultHero = {
   tagline: "RESLARC - Remote Sensing and Land Resources Consultant",
   title: "GROUP",
   description:
-    "RESLARC Group Nigeria is a conglomerate of companies specializing in Geospatial, Geosciences, Information Technology Management, Environmental and Human Capacity Building.",
+    "RESLARC operates through a network of specialized companies that provide complementary expertise across the geospatial intelligence and technology value chain. Together, these companies form an integrated ecosystem delivering end-to-end geospatial intelligence solutions, environmental intelligence services, technology development, and professional training programs. ",
   color: "rgb(32 96 223 / var(--tw-bg-opacity, 1))",
 }
 

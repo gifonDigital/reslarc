@@ -69,7 +69,7 @@ const sectors = [
   },
   {
     icon: School2,
-    title: "GEOINT Capacity Development",
+    title: "Training & Certification",
     points: [
       "Professional training programs",
       "Intelligence analysis training",

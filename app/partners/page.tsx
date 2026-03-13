@@ -41,7 +41,7 @@ const PartnersPage = () => {
           <div id="vision" className="items-center">
             <div>
               <span className="text-2xl font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercas mb-3 block">
-                PARTNERSHIPS Over the Years
+                CLIENTS Over the Years
               </span>
               <div className="space-y-4 text-muted-foreground font-body text-justify leading-relaxed">
                 <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-mauve-500">
