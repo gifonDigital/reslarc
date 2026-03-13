@@ -1,6 +1,7 @@
 import { motion, AnimatePresence } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { ChevronRight } from "lucide-react"
+import Link from "next/link"
 import Image from "next/image"
 import RESLARC3d from "../../public/logo/3dR.png"
 import submark3d from "../../public/logo/submark.png"
@@ -39,12 +40,14 @@ const HeroSection = () => {
               Innovate. Collaborate. Lead.
             </h1>
             <div className="mt-8 flex items-center justify-center gap-4">
+              <Link href="/group" className="cursor-pointer">
               <Button
-                size="lg"
-                className="rounded-full bg-reslarc-gold px-8 text-white font-semibold shadow-lg hover:bg-yellow-600"
+              size="lg"
+              className="rounded-full bg-reslarc-gold px-8 pointer text-white font-semibold shadow-lg hover:bg-yellow-600"
               >
                 Explore Platform
               </Button>
+                </Link>
               <Button
                 variant="ghost"
                 size="lg"

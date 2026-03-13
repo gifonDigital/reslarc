@@ -4,49 +4,50 @@ import { subsites } from "@/data/subsites"
 import { Button } from "@/components/ui/button"
 
 interface SubSiteNavProps {
-  activeSubSite: string
+  activeSubSite: string;
+  activeTab: number;
+  onTabChange: (index: number) => void;
 }
 
-const SubSiteNav = ({ activeSubSite }: SubSiteNavProps) => {
-  const sub = subsites.find((s) => s.id === activeSubSite)
-  const [activeLink, setActiveLink] = useState(0)
+const SubSiteNav = ({ activeSubSite, activeTab, onTabChange }: SubSiteNavProps) => {
+  const sub = subsites.find((s) => s.id === activeSubSite);
 
   // Update active link based on scroll position
-  useEffect(() => {
-    if (!sub) return
+  // useEffect(() => {
+  //   if (!sub) return
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const index = sub.navLinks.findIndex(
-              (link) => link.toLowerCase() === entry.target.id
-            )
-            if (index !== -1) setActiveLink(index)
-          }
-        })
-      },
-      // Adjust rootMargin so the tab changes when the section hits the top 1/4th of the screen
-      { rootMargin: "-20% 0px -80% 0px" } 
-    )
+  //   const observer = new IntersectionObserver(
+  //     (entries) => {
+  //       entries.forEach((entry) => {
+  //         if (entry.isIntersecting) {
+  //           const index = sub.navLinks.findIndex(
+  //             (link) => link.toLowerCase() === entry.target.id
+  //           )
+  //           if (index !== -1) setActiveLink(index)
+  //         }
+  //       })
+  //     },
+  //     // Adjust rootMargin so the tab changes when the section hits the top 1/4th of the screen
+  //     { rootMargin: "-20% 0px -80% 0px" } 
+  //   )
 
-    sub.navLinks.forEach((link) => {
-      const el = document.getElementById(link.toLowerCase())
-      if (el) observer.observe(el)
-    })
+  //   sub.navLinks.forEach((link) => {
+  //     const el = document.getElementById(link.toLowerCase())
+  //     if (el) observer.observe(el)
+  //   })
 
-    return () => observer.disconnect()
-  }, [sub])
+  //   return () => observer.disconnect()
+  // }, [sub])
 
-  const handleScroll = (link: string, index: number) => {
-    setActiveLink(index)
-    const element = document.getElementById(link.toLowerCase())
-    if (element) {
-      // Offset by ~120px to account for the sticky headers so content isn't hidden under them
-      const y = element.getBoundingClientRect().top + window.scrollY - 120
-      window.scrollTo({ top: y, behavior: "smooth" })
-    }
-  }
+  // const handleScroll = (link: string, index: number) => {
+  //   setActiveLink(index)
+  //   const element = document.getElementById(link.toLowerCase())
+  //   if (element) {
+  //     // Offset by ~120px to account for the sticky headers so content isn't hidden under them
+  //     const y = element.getBoundingClientRect().top + window.scrollY - 120
+  //     window.scrollTo({ top: y, behavior: "smooth" })
+  //   }
+  // }
 
   if (!sub) return null
 
@@ -57,15 +58,13 @@ const SubSiteNav = ({ activeSubSite }: SubSiteNavProps) => {
           {sub.navLinks.map((link, i) => (
             <button
               key={link}
-              onClick={() => handleScroll(link, i)}
+              onClick={() => onTabChange(i)}
               className={`relative whitespace-nowrap px-4 py-3.5 text-sm font-medium transition-colors ${
-                activeLink === i
-                  ? "text-foreground"
-                  : "text-muted-foreground hover:text-foreground"
+                activeTab === i ? "text-reslarc-gold" : "text-mauve-800 hover:text-reslarc-gold"
               }`}
             >
               {link}
-              {activeLink === i && (
+              {activeTab === i && (
                 <motion.div
                   layoutId={`subnav-${activeSubSite}`}
                   className="absolute bottom-0 left-2 right-2 h-0.5 rounded-full"
@@ -78,8 +77,8 @@ const SubSiteNav = ({ activeSubSite }: SubSiteNavProps) => {
         </nav>
         <Button
           size="sm"
-          className="hidden rounded-full text-xs md:flex"
-          style={{ backgroundColor: sub.color, color: "#fff" }}
+          className="hidden rounded-full text-xs text-white md:flex"
+          style={{ backgroundColor: sub.color }}
         >
           Explore {sub.name}
         </Button>

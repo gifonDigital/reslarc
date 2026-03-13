@@ -9,9 +9,14 @@ import GroupsHero from "./components/GroupsHero"
 
 const Groups = () => {
   const [activeSubSite, setActiveSubSite] = useState<string | null>(null)
+  const [activeTab, setActiveTab] = useState(0)
 
   const handleSubSiteChange = (id: string) => {
-    setActiveSubSite((prev) => (prev === id ? null : id))
+    setActiveSubSite((prev) => {
+      if (prev === id) return null
+      setActiveTab(0)
+      return id
+    })
   }
 
   return (
@@ -21,8 +26,14 @@ const Groups = () => {
         activeSubSite={activeSubSite}
         onSubSiteChange={handleSubSiteChange}
       />
-      {activeSubSite && <SubSiteNav activeSubSite={activeSubSite} />}
-      <SubSiteContent activeSubSite={activeSubSite} />
+              {activeSubSite && (
+          <SubSiteNav
+            activeSubSite={activeSubSite}
+            activeTab={activeTab}
+            onTabChange={setActiveTab}
+          />
+        )}
+        <SubSiteContent activeSubSite={activeSubSite} activeTab={activeTab} />
     </main>
   )
 }
