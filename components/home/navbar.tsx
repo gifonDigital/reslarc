@@ -2,7 +2,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import Logo from "../../public/logo/head.svg"
+import Logo from "../../public/logo/head.png"
 import { Menu, X, ChevronDown } from "lucide-react"
 
 const navItems = [
@@ -43,7 +43,7 @@ const Navbar = () => {
       <div className="container mx-auto flex items-center justify-between h-16 px-4 lg:px-8">
         {/* Logo */}
         <Link href="/" className="flex">
-          <Image src={Logo} alt="icon" className="lg:h-12 lg:w-48 h-16 w-40" />
+          <Image src={Logo} alt="logo" priority className="lg:h-8 lg:w-48 h-7 w-40" />
         </Link>
 
         {/* Desktop nav */}

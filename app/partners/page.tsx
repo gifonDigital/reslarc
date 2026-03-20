@@ -41,7 +41,7 @@ const PartnersPage = () => {
           <div id="vision" className="items-center">
             <div>
               <span className="text-2xl font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercas mb-3 block">
-                CLIENTS Over the Years
+                Our CLIENTS Over the Years
               </span>
               <div className="space-y-4 text-muted-foreground font-body text-justify leading-relaxed">
                 <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-mauve-500">
@@ -51,10 +51,10 @@ const PartnersPage = () => {
                 <ol className="list-disc list-inside font-semibold space-y-2">
                   <li>Chevron Nigeria Limited (CNL)</li>
                   <li>Chevron Petroleum Nigeria Limited (CPNL)</li>
-                  <li>Shell Nigeria Petroleum Production Company (SNEPCO)</li>
+                  <li>Shell Nigeria Exploration and Production Company Limited (SNEPCO)</li>
                   <li>Elf Petroleum Nigeria Limited (EPNL)</li>
                   <li>
-                    Nigerian National Petroleum Development Company (NNPC-now
+                    Nigerian National Petroleum Company (NNPC-now
                     NNPcl)
                   </li>
                   <li>Federal Capital Development Authority</li>

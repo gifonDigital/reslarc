@@ -30,30 +30,38 @@ const HeroSection = () => {
             className="mx-auto max-w-3xl text-center"
           >
             <div className="flex items-center flex-col">
-              <Image src={submark3d} alt="icon" className="lg:h-auto lg:w-36 h-16 w-40 pb-8" />
-              <Image src={RESLARC3d} alt="icon" className="lg:h-auto lg:w-[50vw] h-16 w-40" />
+              <Image
+                src={submark3d}
+                alt="icon"
+                className="h-auto lg:w-36 md:w-32 w-24"
+              />
+              <Image
+                src={RESLARC3d}
+                alt="icon"
+                className="h-auto w-[80vw] md:w-[60vw] lg:w-[50vw] mt-4"
+              />
             </div>
-            <p className="mx-auto max-w-2xl text-lg tracking-widest leading-relaxed bg- text-white/80">
+            <p className="mx-auto max-w-2xl lg:text-lg md:text-base text-sm tracking-widest leading-relaxed bg- text-white/80">
               (Remote Sensing and Land Resources Consultant)
             </p>
             <h1 className="text-lg mt-6 font-bold leading-tight tracking-wide text-white">
               Innovate. Collaborate. Lead.
             </h1>
-            <div className="mt-8 flex items-center justify-center gap-4">
+            <div className="mt-8 flex items-center justify-center gap-4 md:flex-row flex-col">
               <Link href="/group" className="cursor-pointer">
-              <Button
-              size="lg"
-              className="rounded-full bg-reslarc-gold px-8 pointer text-white font-semibold shadow-lg hover:bg-yellow-600"
-              >
-                Explore Platform
-              </Button>
-                </Link>
+                <Button
+                  size="lg"
+                  className="rounded-full bg-reslarc-gold px-8 pointer text-white font-semibold shadow-lg hover:bg-yellow-600"
+                >
+                  Explore Platform
+                </Button>
+              </Link>
               <Button
                 variant="ghost"
                 size="lg"
                 className="group rounded-full border border-white px-6 font-semibold text-white hover:bg-white hover:text-reslarc-blue transition-colors"
               >
-                Sign up for our Newsletter
+                Join our Newsletter
                 <ChevronRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </div>

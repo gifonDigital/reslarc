@@ -33,8 +33,8 @@ const DefaultContent = () => (
                   {sub.icon}
                 </div>
                 <div>
-                  <h3 className="font-[cooper] text-base font-semibold text-foreground">
-                    {sub.name}
+                  <h3 className="font-[cooper] text-base font-semibold text-reslarc-gold">
+                    RESLARC {sub.name}
                   </h3>
                   <p className="text-xs text-muted-foreground">{sub.tagline}</p>
                 </div>
@@ -43,16 +43,16 @@ const DefaultContent = () => (
                 {sub.description}
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
-                {sub.features.slice(0, 3).map((f) => (
+                {sub.specializations.slice(0, 3).map((s) => (
                   <span
-                    key={f.title}
+                    key={s}
                     className="rounded-full px-2.5 py-1 text-[11px] font-medium"
                     style={{
                       backgroundColor: `${sub.color}10`,
                       color: sub.color,
                     }}
                   >
-                    {f.title}
+                    {s}
                   </span>
                 ))}
               </div>

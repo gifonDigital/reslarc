@@ -4,7 +4,6 @@ import { useState } from "react"
 import SubSiteNav from "@/components/SubSiteNav"
 import SubSiteContent from "@/components/SubSiteContent"
 import FloatingNav from "@/components/FloatingNav"
-import HeroSection from "@/components/home/HeroSection"
 import GroupsHero from "./components/GroupsHero"
 
 const Groups = () => {
