@@ -3,6 +3,7 @@
 :root {
   --font-display: var(--font-cooper);
   --font-cooper: var(--font-cooper);
+  --font-sans: var(--font-roboto);
 
   --background: 210 20% 98%;
   --foreground: 220 25% 10%;

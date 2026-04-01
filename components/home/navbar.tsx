@@ -59,7 +59,7 @@ const Navbar = () => {
             >
               <Link
                 href={`/${item.label.toLowerCase().replace(/ /g, "-")}`}
-                className="flex items-center gap-1 px-4 py-2 font-bold uppercase text-sm text-reslarc-gold hover:text-white hover:bg-reslarc-gold transition-colors rounded-md"
+                className="flex items-center gap-1 px-4 py-2 font-bold font-sans uppercase text-sm text-reslarc-gold hover:text-white hover:bg-reslarc-gold transition-colors rounded-md"
               >
                 {item.label}
                 {hasChildren(item) && (

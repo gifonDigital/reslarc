@@ -91,10 +91,10 @@ function OverviewTab({ sub }: { sub: SubSite }) {
         <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground">
           {sub.tagline}
         </p>
-        <h2 className="mt-2 font-['Sora'] text-3xl font-bold text-foreground md:text-4xl">
+        <h2 className="mt-2 font-['cooper'] text-3xl font-bold text-foreground md:text-4xl">
           What's inside {sub.name}
         </h2>
-        <p className="mt-4 max-w-2xl text-muted-foreground">
+        <p className="mt-4 max-w-2xl font-sans text-muted-foreground">
           {sub.description}
         </p>
       </div>
@@ -108,16 +108,10 @@ function OverviewTab({ sub }: { sub: SubSite }) {
           >
             <Card className="group h-full border-border/50 bg-card transition-all hover:-translate-y-1 hover:shadow-lg">
               <CardContent className="p-6">
-                <div
-                  className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl text-2xl"
-                  style={{ backgroundColor: `${sub.color}15` }}
-                >
-                  {feature.icon}
-                </div>
-                <h3 className="mb-2 font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="mb-2 font-['cooper'] text-base font-semibold text-foreground">
                   {feature.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
+                <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                   {feature.description}
                 </p>
               </CardContent>
@@ -140,15 +134,15 @@ function CtaBlock({ sub }: { sub: SubSite }) {
         border: `1px solid ${sub.color}20`,
       }}
     >
-      <h3 className="font-['Sora'] text-2xl font-bold text-foreground md:text-3xl">
+      <h3 className="font-['cooper'] text-2xl font-bold text-foreground md:text-3xl">
         Ready to dive into {sub.name}?
       </h3>
-      <p className="mx-auto mt-3 max-w-lg text-muted-foreground">
+      <p className="mx-auto mt-3 max-w-lg font-sans text-muted-foreground">
         Access the full suite of tools, data, and resources that {sub.name}{" "}
         offers.
       </p>
       <button
-        className="mt-6 rounded-full px-8 py-3 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-105"
+        className="mt-6 rounded-full px-8 py-3 text-sm font-sans font-semibold text-white shadow-lg transition-transform hover:scale-105"
         style={{ backgroundColor: sub.color }}
       >
         Launch {sub.name}
@@ -194,15 +188,15 @@ function TigerWhatWeDo({ sub }: { sub: SubSite }) {
           >
             <div className="rounded-xl border border-border/50 bg-card p-6">
               <div
-                className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg text-lg"
+                className="mb-3 flex h-10 w-10 font-['cooper'] items-center rounded-lg text-lg"
                 style={{ backgroundColor: `${sub.color}15` }}
               >
                 {i + 1}
               </div>
-              <h3 className="mb-2 font-['Sora'] text-lg font-semibold text-foreground">
+              <h3 className="mb-2 font-['cooper'] text-lg font-semibold text-foreground">
                 {item.title}
               </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                 {item.desc}
               </p>
             </div>
@@ -218,32 +212,26 @@ function TigerServices({ sub }: { sub: SubSite }) {
     {
       title: "Biodiversity Surveys",
       desc: "Comprehensive species inventories and habitat assessments for protected areas and development projects.",
-      icon: "🔬",
     },
     {
       title: "GIS & Remote Sensing",
       desc: "Spatial analysis, land-use mapping, and deforestation monitoring using satellite imagery.",
-      icon: "🛰️",
     },
     {
       title: "Environmental Impact Assessments",
       desc: "Detailed EIA reports for infrastructure and industrial projects near sensitive habitats.",
-      icon: "📋",
     },
     {
       title: "Training & Capacity Building",
       desc: "Field training for forest department staff, rangers, and community conservation volunteers.",
-      icon: "🎓",
     },
     {
       title: "Conservation Technology",
       desc: "Deployment and maintenance of camera traps, acoustic monitors, and wildlife tracking systems.",
-      icon: "📡",
     },
     {
       title: "Report & Publication",
       desc: "High-quality conservation reports, peer-reviewed papers, and multimedia documentation.",
-      icon: "📊",
     },
   ]
   return (
@@ -263,11 +251,10 @@ function TigerServices({ sub }: { sub: SubSite }) {
           >
             <Card className="h-full border-border/50 bg-card transition-all hover:-translate-y-1 hover:shadow-lg">
               <CardContent className="p-6">
-                <span className="text-3xl">{s.icon}</span>
-                <h3 className="mt-4 mb-2 font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="mt-4 mb-2 font-['cooper'] text-base font-semibold text-foreground">
                   {s.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
+                <p className="text-base leading-relaxed font-sans text-muted-foreground">
                   {s.desc}
                 </p>
               </CardContent>
@@ -350,10 +337,10 @@ function AcademyCourses({ sub }: { sub: SubSite }) {
                     {c.duration}
                   </span>
                 </div>
-                <h3 className="mb-2 font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="mb-2 font-['cooper'] text-base font-semibold text-foreground">
                   {c.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
+                <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                   {c.desc}
                 </p>
                 <button
@@ -410,19 +397,13 @@ function AcademyCertification({ sub }: { sub: SubSite }) {
             transition={{ delay: i * 0.1 }}
           >
             <div className="rounded-xl border border-border/50 bg-card p-6">
-              <div
-                className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg text-xl"
-                style={{ backgroundColor: `${sub.color}15` }}
-              >
-                🏆
-              </div>
-              <h3 className="mb-2 font-['Sora'] text-lg font-semibold text-foreground">
+              <h3 className="mb-2 font-['cooper'] text-lg font-semibold text-foreground">
                 {c.title}
               </h3>
-              <p className="mb-3 text-sm leading-relaxed text-muted-foreground">
+              <p className="mb-3 text-sm font-sans leading-relaxed text-muted-foreground">
                 {c.desc}
               </p>
-              <p className="text-xs font-medium text-muted-foreground">
+              <p className="text-xs font-medium font-sans text-muted-foreground">
                 <span className="font-semibold text-foreground">
                   Requirements:
                 </span>{" "}
@@ -486,17 +467,17 @@ function AcademyWorkshops({ sub }: { sub: SubSite }) {
           >
             <div className="flex flex-col gap-4 rounded-xl border border-border/50 bg-card p-6 md:flex-row md:items-center md:justify-between">
               <div>
-                <h3 className="font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="font-['cooper'] text-base font-semibold text-foreground">
                   {w.title}
                 </h3>
-                <div className="mt-1 flex flex-wrap gap-3 text-sm text-muted-foreground">
+                <div className="mt-1 flex flex-wrap gap-3 font-sans text-sm text-muted-foreground">
                   <span>📅 {w.date}</span>
                   <span>📍 {w.location}</span>
                   <span>👥 {w.spots} spots available</span>
                 </div>
               </div>
               <button
-                className="shrink-0 rounded-full px-6 py-2.5 text-sm font-semibold text-white transition-transform hover:scale-105"
+                className="shrink-0 rounded-full px-6 py-2.5 text-sm font-sans font-semibold text-white transition-transform hover:scale-105"
                 style={{ backgroundColor: sub.color }}
               >
                 Register
@@ -533,7 +514,7 @@ function AcademyGallery({ sub }: { sub: SubSite }) {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: i * 0.08 }}
           >
-            <div className="group overflow-hidden rounded-xl border border-border/50">
+            <div className="group overflow-hidden font-sans rounded-xl border border-border/50">
               <div
                 className="flex h-48 items-center justify-center text-4xl"
                 style={{ backgroundColor: img.bg }}
@@ -590,15 +571,15 @@ function CastMPWhatWeDo({ sub }: { sub: SubSite }) {
           >
             <div className="rounded-xl border border-border/50 bg-card p-6">
               <div
-                className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg text-lg font-bold"
+                className="mb-3 flex h-10 w-10 items-center font-['cooper'] rounded-lg text-lg font-bold"
                 style={{ backgroundColor: `${sub.color}15`, color: sub.color }}
               >
                 {i + 1}
               </div>
-              <h3 className="mb-2 font-['Sora'] text-lg font-semibold text-foreground">
+              <h3 className="mb-2 font-['cooper'] text-lg font-semibold text-foreground">
                 {item.title}
               </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                 {item.desc}
               </p>
             </div>
@@ -614,22 +595,18 @@ function CastMPSolutions({ sub }: { sub: SubSite }) {
     {
       title: "Policy Dashboard",
       desc: "A real-time monitoring platform tracking policy implementation status, compliance metrics, and regulatory changes across regions.",
-      icon: "📊",
     },
     {
       title: "Stakeholder Portal",
       desc: "Secure, role-based access for partners and collaborators to share documents, track action items, and coordinate initiatives.",
-      icon: "🤝",
     },
     {
       title: "Document Management System",
       desc: "Centralized repository for policy documents, white papers, MOUs, and institutional frameworks with version control.",
-      icon: "📁",
     },
     {
       title: "Impact Assessment Framework",
       desc: "Standardized tools for evaluating the effectiveness of policy interventions and conservation management strategies.",
-      icon: "📈",
     },
   ]
   return (
@@ -649,11 +626,10 @@ function CastMPSolutions({ sub }: { sub: SubSite }) {
           >
             <Card className="h-full border-border/50 bg-card transition-all hover:-translate-y-1 hover:shadow-lg">
               <CardContent className="p-6">
-                <span className="text-3xl">{s.icon}</span>
-                <h3 className="mt-4 mb-2 font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="mt-4 mb-2 font-['cooper'] text-base font-semibold text-foreground">
                   {s.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
+                <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                   {s.desc}
                 </p>
               </CardContent>
@@ -676,10 +652,10 @@ function DataLabInquiries({ sub }: { sub: SubSite }) {
       />
       <div className="grid gap-8 md:grid-cols-2">
         <div className="rounded-xl border border-border/50 bg-card p-8">
-          <h3 className="mb-4 font-['Sora'] text-lg font-semibold text-foreground">
+          <h3 className="mb-4 font-['cooper'] text-lg font-semibold text-foreground">
             Submit a Data Request
           </h3>
-          <div className="space-y-4">
+          <div className="space-y-4 font-sans">
             <div>
               <label className="mb-1.5 block text-sm font-medium text-foreground">
                 Full Name
@@ -731,9 +707,9 @@ function DataLabInquiries({ sub }: { sub: SubSite }) {
             </button>
           </div>
         </div>
-        <div className="space-y-6">
+        <div className="space-y-6 font-sans">
           <div className="rounded-xl border border-border/50 bg-card p-6">
-            <h4 className="mb-2 font-['Sora'] font-semibold text-foreground">
+            <h4 className="mb-2 font-['cooper'] font-semibold text-foreground">
               Open Datasets
             </h4>
             <p className="mb-4 text-sm text-muted-foreground">
@@ -766,7 +742,7 @@ function DataLabInquiries({ sub }: { sub: SubSite }) {
               border: `1px solid ${sub.color}20`,
             }}
           >
-            <h4 className="mb-2 font-['Sora'] font-semibold text-foreground">
+            <h4 className="mb-2 font-['cooper'] font-semibold text-foreground">
               Need API Access?
             </h4>
             <p className="text-sm text-muted-foreground">
@@ -797,10 +773,10 @@ function GenericInquiries({ sub }: { sub: SubSite }) {
       />
       <div className="grid gap-8 md:grid-cols-2">
         <div className="rounded-xl border border-border/50 bg-card p-8">
-          <h3 className="mb-4 font-['Sora'] text-lg font-semibold text-foreground">
+          <h3 className="mb-4 font-['cooper'] text-lg font-semibold text-foreground">
             Send Us a Message
           </h3>
-          <div className="space-y-4">
+          <div className="space-y-4 font-sans">
             <div>
               <label className="mb-1.5 block text-sm font-medium text-foreground">
                 Full Name
@@ -849,9 +825,9 @@ function GenericInquiries({ sub }: { sub: SubSite }) {
             </button>
           </div>
         </div>
-        <div className="space-y-6">
+        <div className="space-y-6 font-sans">
           <div className="rounded-xl border border-border/50 bg-card p-6">
-            <h4 className="mb-2 font-['Sora'] font-semibold text-foreground">
+            <h4 className="mb-2 font-['cooper'] font-semibold text-foreground">
               Frequently Asked Questions
             </h4>
             {[
@@ -875,7 +851,7 @@ function GenericInquiries({ sub }: { sub: SubSite }) {
               border: `1px solid ${sub.color}20`,
             }}
           >
-            <h4 className="mb-2 font-['Sora'] font-semibold text-foreground">
+            <h4 className="mb-2 font-['cooper'] font-semibold text-foreground">
               Direct Contact
             </h4>
             <p className="text-sm text-muted-foreground">
@@ -951,10 +927,10 @@ function SpeedResearch({ sub }: { sub: SubSite }) {
                 >
                   {p.status}
                 </span>
-                <h3 className="mt-3 mb-2 font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="mt-3 mb-2 font-['cooper'] text-base font-semibold text-foreground">
                   {p.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
+                <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                   {p.desc}
                 </p>
               </CardContent>
@@ -1007,7 +983,7 @@ function SpeedJoinUs({ sub }: { sub: SubSite }) {
           >
             <div className="flex flex-col gap-4 rounded-xl border border-border/50 bg-card p-6 md:flex-row md:items-center md:justify-between">
               <div>
-                <h3 className="font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="font-['cooper'] text-base font-semibold text-foreground">
                   {r.title}
                 </h3>
                 <div className="mt-1 flex flex-wrap gap-3 text-sm text-muted-foreground">
@@ -1036,32 +1012,26 @@ function GlobalTradeServices({ sub }: { sub: SubSite }) {
     {
       title: "Trade Flow Analysis",
       desc: "Comprehensive mapping and analysis of wildlife trade routes, volumes, and patterns across borders.",
-      icon: "🗺️",
     },
     {
       title: "CITES Compliance Audits",
       desc: "Detailed compliance assessments ensuring adherence to CITES regulations and national trade laws.",
-      icon: "✅",
     },
     {
       title: "Market Surveillance",
       desc: "Continuous monitoring of online and physical markets for illegal wildlife products.",
-      icon: "👁️",
     },
     {
       title: "Customs Training",
       desc: "Specialized training for border agents on identifying protected species and fraudulent documentation.",
-      icon: "🛃",
     },
     {
       title: "Supply Chain Verification",
       desc: "End-to-end traceability systems for legal wildlife products and sustainable resources.",
-      icon: "🔗",
     },
     {
       title: "Risk Assessment",
       desc: "Country-level risk profiling for wildlife trafficking and trade compliance gaps.",
-      icon: "⚠️",
     },
   ]
   return (
@@ -1081,11 +1051,10 @@ function GlobalTradeServices({ sub }: { sub: SubSite }) {
           >
             <Card className="h-full border-border/50 bg-card transition-all hover:-translate-y-1 hover:shadow-lg">
               <CardContent className="p-6">
-                <span className="text-3xl">{s.icon}</span>
-                <h3 className="mt-4 mb-2 font-['Sora'] text-base font-semibold text-foreground">
+                <h3 className="mt-4 mb-2 font-['cooper'] text-base font-semibold text-foreground">
                   {s.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
+                <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                   {s.desc}
                 </p>
               </CardContent>
@@ -1102,22 +1071,18 @@ function GlobalTradeWorkWithUs({ sub }: { sub: SubSite }) {
     {
       title: "Government Agencies",
       desc: "Partner with us to strengthen your wildlife trade enforcement and compliance capabilities.",
-      icon: "🏛️",
     },
     {
       title: "International Organizations",
       desc: "Collaborate on cross-border trade monitoring and joint enforcement operations.",
-      icon: "🌍",
     },
     {
       title: "Research Institutions",
       desc: "Contribute to trade data analysis, species identification, and forensic science.",
-      icon: "🔬",
     },
     {
       title: "Private Sector",
       desc: "Ensure your supply chains are free from illegal wildlife products with our verification services.",
-      icon: "🏢",
     },
   ]
   return (
@@ -1136,11 +1101,10 @@ function GlobalTradeWorkWithUs({ sub }: { sub: SubSite }) {
             transition={{ delay: i * 0.1 }}
           >
             <div className="rounded-xl border border-border/50 bg-card p-6">
-              <span className="text-3xl">{p.icon}</span>
-              <h3 className="mt-3 mb-2 font-['Sora'] text-lg font-semibold text-foreground">
+              <h3 className="mt-3 mb-2 font-['cooper'] text-lg font-semibold text-foreground">
                 {p.title}
               </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                 {p.desc}
               </p>
               <button
@@ -1195,15 +1159,15 @@ function EnergyWhoAreWe({ sub }: { sub: SubSite }) {
           >
             <div className="rounded-xl border border-border/50 bg-card p-6">
               <div
-                className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg text-lg font-bold"
+                className="mb-3 flex h-10 w-10 items-center font-['cooper'] rounded-lg text-lg font-bold"
                 style={{ backgroundColor: `${sub.color}15`, color: sub.color }}
               >
                 {i + 1}
               </div>
-              <h3 className="mb-2 font-['Sora'] text-lg font-semibold text-foreground">
+              <h3 className="mb-2 font-['cooper'] text-lg font-semibold text-foreground">
                 {t.title}
               </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                 {t.desc}
               </p>
             </div>
@@ -1227,13 +1191,15 @@ function SectionHeader({
 }) {
   return (
     <div className="mb-10">
-      <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground">
+      <p className="text-xs font-bold font-sans uppercase tracking-[0.15em] text-muted-foreground">
         {label}
       </p>
-      <h2 className="mt-2 font-['Sora'] text-3xl font-bold text-foreground md:text-4xl">
+      <h2 className="mt-2 font-['cooper'] text-3xl font-bold text-foreground md:text-4xl">
         {title}
       </h2>
-      <p className="mt-4 max-w-2xl text-muted-foreground">{description}</p>
+      <p className="mt-4 max-w-2xl font-sans text-muted-foreground">
+        {description}
+      </p>
     </div>
   )
 }
@@ -1264,12 +1230,6 @@ const DefaultContent = () => (
           <Card className="group h-full border-border/50 bg-card transition-all hover:-translate-y-1 hover:shadow-lg">
             <CardContent className="p-6">
               <div className="mb-4 flex items-center gap-3">
-                <div
-                  className="flex h-11 w-11 items-center justify-center rounded-xl text-xl"
-                  style={{ backgroundColor: `${sub.color}15` }}
-                >
-                  {sub.icon}
-                </div>
                 <div>
                   <h3 className="font-[cooper] text-base font-semibold text-reslarc-gold">
                     RESLARC {sub.name}
@@ -1277,14 +1237,14 @@ const DefaultContent = () => (
                   <p className="text-xs text-muted-foreground">{sub.tagline}</p>
                 </div>
               </div>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                 {sub.description}
               </p>
-              <div className="mt-4 flex flex-wrap gap-2">
+              <div className="mt-4 flex font-sans flex-wrap gap-2">
                 {sub.specializations.slice(0, 3).map((s) => (
                   <span
                     key={s}
-                    className="rounded-full px-2.5 py-1 text-[11px] font-medium"
+                    className="rounded-full py-1 text-[13px] font-medium"
                     style={{
                       backgroundColor: `${sub.color}10`,
                       color: sub.color,

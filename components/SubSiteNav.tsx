@@ -54,7 +54,7 @@ const SubSiteNav = ({ activeSubSite, activeTab, onTabChange }: SubSiteNavProps) 
   return (
     <div className="sticky top-16 z-30 border-b border-border bg-background/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 lg:px-8">
-        <nav className="flex items-center gap-0 overflow-x-auto no-scrollbar">
+        <nav className="flex items-center font-sans gap-0 overflow-x-auto no-scrollbar">
           {sub.navLinks.map((link, i) => (
             <button
               key={link}

@@ -40,7 +40,7 @@ const FloatingNav = ({ activeSubSite, onSubSiteChange }: FloatingNavProps) => {
     }
   }, [])
   return (
-    <div className="relative z-20 -mt-12 top-0 px-4 mb-8">
+    <div className="relative z-20 -mt-8 top-0 px-4 mb-8">
       <div className="mx-auto max-w-4xl relative">
         {/* Left arrow */}
         <button
@@ -73,8 +73,7 @@ const FloatingNav = ({ activeSubSite, onSubSiteChange }: FloatingNavProps) => {
                     : "text-muted-foreground hover:text-foreground"
                 }`}
               >
-                <span className="text-xl">{sub.icon}</span>
-                <span className="text-xs font-semibold">{sub.name}</span>
+                <span className="text-base font-[cooper]">{sub.name}</span>
                 {isActive && (
                   <motion.div
                     layoutId="floating-indicator"

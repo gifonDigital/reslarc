@@ -26,12 +26,6 @@ const DefaultContent = () => (
           >
             <CardContent className="p-6">
               <div className="mb-4 flex items-center gap-3">
-                <div
-                  className="flex h-11 w-11 items-center justify-center rounded-xl text-xl"
-                  style={{ backgroundColor: `${sub.color}15` }}
-                >
-                  {sub.icon}
-                </div>
                 <div>
                   <h3 className="font-[cooper] text-base font-semibold text-reslarc-gold">
                     RESLARC {sub.name}
@@ -39,14 +33,14 @@ const DefaultContent = () => (
                   <p className="text-xs text-muted-foreground">{sub.tagline}</p>
                 </div>
               </div>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                 {sub.description}
               </p>
-              <div className="mt-4 flex flex-wrap gap-2">
+              <div className="mt-4 flex font-sans flex-wrap gap-2">
                 {sub.specializations.slice(0, 3).map((s) => (
                   <span
                     key={s}
-                    className="rounded-full px-2.5 py-1 text-[11px] font-medium"
+                    className="rounded-full py-1 text-[11px] font-medium"
                     style={{
                       backgroundColor: `${sub.color}10`,
                       color: sub.color,

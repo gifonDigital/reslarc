@@ -44,10 +44,10 @@ const HeroSection = () => {
             <p className="mx-auto max-w-2xl lg:text-lg md:text-base text-sm tracking-widest leading-relaxed bg- text-white/80">
               (Remote Sensing and Land Resources Consultant)
             </p>
-            <h1 className="text-lg mt-6 font-bold leading-tight tracking-wide text-white">
+            <h1 className="text-lg mt-6 font-bold font-sans leading-tight tracking-wide text-white">
               Innovate. Collaborate. Lead.
             </h1>
-            <div className="mt-8 flex items-center justify-center gap-4 md:flex-row flex-col">
+            <div className="mt-8 flex items-center font-sans justify-center gap-4 md:flex-row flex-col">
               <Link href="/group" className="cursor-pointer">
                 <Button
                   size="lg"
