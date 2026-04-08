@@ -2,6 +2,7 @@ import { subsites } from "@/data/subsites"
 import Image from "next/image"
 import Logo from "@/public/logo/head.svg"
 
+
 const Footer = () => (
   <footer className="border-t border-border bg-reslarc-blue">
     <div className="mx-auto max-w-7xl px-4 py-12 lg:px-8">
@@ -18,6 +19,14 @@ const Footer = () => (
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-white">
             A unified digital ecosystem driving innovation, research, and
             conservation across the globe.
+          </p>
+          <br /><br />
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-white">
+            USA Office: RESLARC LLC. USA
+          </p>
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-white">
+            Nigeria Office :
+            12, Richard Clapperton Street, Off Maman Nasir Street, Asokoro District, Abuja-Nigeria
           </p>
         </div>
 

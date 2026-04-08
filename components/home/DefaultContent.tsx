@@ -14,7 +14,7 @@ const DefaultContent = () => (
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
           for GEOINT, GEOSPATIAL, GEOSCIENCES, INFORNATION SECURITY, INFORMATION
-          TECHNOLOGY, ENVIRONMENTAL and MANAGEMENT DEVELOPMENT
+          TECHNOLOGY, ENVIRONMENTAL and HUMAN CAPACITY DEVELOPMENT
         </p>
       </div>
 

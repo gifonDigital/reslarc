@@ -57,7 +57,7 @@ const ProjectsPage = () => {
         <div className="mx-auto max-w-7xl">
           <p className="mt-3 max-w-2xl text-muted-foreground">
             A comprehensive record of RESLARC's field projects, environmental
-            assessments, and consultancy engagements spanning over three
+            assessments, and mapping spanning over three
             decades.
           </p>
           <div className="relative mt-6 max-w-md">
