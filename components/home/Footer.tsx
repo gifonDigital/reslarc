@@ -25,7 +25,7 @@ const Footer = () => (
             USA Office: RESLARC LLC. USA
           </p>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-white">
-            Nigeria Office :
+            Nigeria Office:
             12, Richard Clapperton Street, Off Maman Nasir Street, Asokoro District, Abuja-Nigeria
           </p>
         </div>

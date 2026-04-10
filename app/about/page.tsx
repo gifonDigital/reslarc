@@ -95,7 +95,7 @@ const About = () => {
               services. <br />
             <Link
               href="/group"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-reslarc-blue hover:underline font-body"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-reslarc-blue hover:underline font-body"
             >
               Learn more about RESLARC GROUP{" "}
               <ArrowRight className="w-3.5 h-3.5" />
@@ -158,7 +158,7 @@ const About = () => {
               vision: to develop indigenous expertise in geospatial sciences and
               environmental intelligence at a time when such capabilities were
               almost entirely dependent on foreign institutions. What started as
-              a modest ambition has since grown into a national mission—to
+              a modest ambition has since grown into a national mission to
               ensure that Nigeria, and Africa as a whole, lead in Geospatial
               Intelligence (GEOINT), Earth Observation technologies, and spatial
               decision support systems.
@@ -214,11 +214,13 @@ const About = () => {
               for national decision-making. The journey is ongoing, but the
               vision remains clear: a Nigeria that leads Africa, and Africa that
               thrives through geospatial intelligence. <br /> <br />
+              <span className="font-semibold">
               Dr. AA Usman
               <br />
               Founder & Chief Executive Officer
               <br />
               RESLARC Group
+              </span>
             </p>
           </div>
         </div>

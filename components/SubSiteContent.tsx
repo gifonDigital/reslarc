@@ -1213,8 +1213,11 @@ const DefaultContent = () => (
       <h2 className="mt-2 font-[cooper] text-3xl font-bold text-foreground md:text-4xl">
         The One-Stop-Shop
       </h2>
+              <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground">
+          for
+        </p>
       <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-        for GEOINT, GEOSPATIAL, GEOSCIENCES, INFORNATION SECURITY, INFORMATION
+        GEOINT, GEOSPATIAL, GEOSCIENCES, INFORNATION SECURITY, INFORMATION
         TECHNOLOGY, ENVIRONMENTAL and HUMAN CAPACITY DEVELOPMENT
       </p>
     </div>
