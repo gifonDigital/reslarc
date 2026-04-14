@@ -48,51 +48,49 @@ const About = () => {
             Our Story
           </span>
           <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
-              Founded in January 1995, RESLARC is a pioneering Nigerian
-              organization specializing in Geospatial Technologies, Earth
-              Observation, Geospatial Intelligence (GEOINT), Environmental
-              Intelligence, and Advanced Spatial Analytics. Over the past three
-              decades, RESLARC has developed extensive technical expertise in
-              the application of geospatial technologies to support national
-              security, environmental management, infrastructure development,
-              governance, and strategic decision making. <br /> <br />
-              From its early beginnings in environmental management and
-              geospatial mapping, RESLARC has evolved into a leading indigenous
-              GEOINT capability developer in West Africa, providing advanced
-              services in:
-              <ol className="list-disc list-inside pt-2 space-y-1">
-                <li>Geospatial Intelligence (GEOINT)</li>
-                <li>Satellite Imagery Analysis</li>
-                <li>Aerial Mapping</li>
-                <li>Environmental Intelligence</li>
-                <li>Geospatial Data Analytics</li>
-                <li>Geophysical Sciences</li>
-                <li>Spatial Decision Support Systems</li>
-              </ol>
-              <br />
-              RESLARC has played a pioneering role in introducing and
-              institutionalizing Geospatial Intelligence within Nigeria’s
-              defence and intelligence ecosystem, particularly since 2010. The
-              organization has successfully conceptualized, designed, and
-              operationalized GEOINT infrastructures and Geospatial Intelligence
-              Data Analysis Centres for several strategic national institutions.
-              These infrastructures continue to support intelligence operations,
-              surveillance, situational awareness, mission planning, and
-              national decision-making processes.
-              <br />
-              <br />
-              In addition to operational services, RESLARC also serves as a
-              major training and capacity development institution through the
-              RESLARC Academy, located in Asokoro District, Abuja, where
-              specialized professional training programs in Geospatial
-              Intelligence, satellite imagery analysis, geospatial technologies,
-              and intelligence applications are delivered to professionals from
-              Nigeria’s defence, intelligence, and security agencies. <br />{" "}
-              <br /> Today, RESLARC has evolved into a diversified group of
-              specialized companies, providing a one stop platform for
-              geospatial intelligence solutions, environmental intelligence,
-              advanced mapping, cyber intelligence, and strategic technology
-              services. <br />
+            Founded in January 1995, RESLARC is a pioneering Nigerian
+            organization specializing in Geospatial Technologies, Earth
+            Observation, Geospatial Intelligence (GEOINT), Environmental
+            Intelligence, and Advanced Spatial Analytics. Over the past three
+            decades, RESLARC has developed extensive technical expertise in the
+            application of geospatial technologies to support national security,
+            environmental management, infrastructure development, governance,
+            and strategic decision making. <br /> <br />
+            From its early beginnings in environmental management and geospatial
+            mapping, RESLARC has evolved into a leading indigenous GEOINT
+            capability developer in West Africa, providing advanced services in:
+            <ol className="list-disc list-inside pt-2 space-y-1">
+              <li>Geospatial Intelligence (GEOINT)</li>
+              <li>Satellite Imagery Analysis</li>
+              <li>Aerial Mapping</li>
+              <li>Environmental Intelligence</li>
+              <li>Geospatial Data Analytics</li>
+              <li>Geophysical Sciences</li>
+              <li>Spatial Decision Support Systems</li>
+            </ol>
+            <br />
+            RESLARC has played a pioneering role in introducing and
+            institutionalizing Geospatial Intelligence within Nigeria’s defence
+            and intelligence ecosystem, particularly since 2010. The
+            organization has successfully conceptualized, designed, and
+            operationalized GEOINT infrastructures and Geospatial Intelligence
+            Data Analysis Centres for several strategic national institutions.
+            These infrastructures continue to support intelligence operations,
+            surveillance, situational awareness, mission planning, and national
+            decision-making processes.
+            <br />
+            <br />
+            In addition to operational services, RESLARC also serves as a major
+            training and capacity development institution through the RESLARC
+            Academy, located in Asokoro District, Abuja, where specialized
+            professional training programs in Geospatial Intelligence, satellite
+            imagery analysis, geospatial technologies, and intelligence
+            applications are delivered to professionals from Nigeria’s defence,
+            intelligence, and security agencies. <br /> <br /> Today, RESLARC
+            has evolved into a diversified group of specialized companies,
+            providing a one stop platform for geospatial intelligence solutions,
+            environmental intelligence, advanced mapping, cyber intelligence,
+            and strategic technology services. <br />
             <Link
               href="/group"
               className="inline-flex items-center gap-1.5 text-sm font-bold text-reslarc-blue hover:underline font-body"
@@ -114,10 +112,7 @@ const About = () => {
           </span>
           <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
             <p>
-              To become Africa’s leading center of excellence in Environmental
-              Services, Geospatial Intelligence, Earth Observation, and Spatial
-              Technologies, supporting national security, sustainable
-              development, and technological innovation across Africa.
+              To provide human resource expertise and solutions to enable organizations meet the objectives of business and operations.
             </p>
           </div>
         </div>
@@ -133,11 +128,7 @@ const About = () => {
           </span>
           <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
             <p>
-              To develop and deploy advanced geospatial intelligence solutions,
-              mapping technologies, environmental intelligence systems, and
-              professional capacity development programs that support national
-              security, governance, infrastructure development, and economic
-              growth in Nigeria and across Africa.
+              Our mission is to develop individuals that will harness the enormous earth resorces and environmental potentials for sustainable growth and make <span className="text-reslarc-gold font-[cooper]">RESLARC</span> the One-Stop-Shop for everything geospatial and environmental
             </p>
           </div>
         </div>
@@ -204,7 +195,8 @@ const About = () => {
               Today, geospatial intelligence is no longer optional; it is a
               strategic imperative for Nigeria. RESLARC’s continued commitment
               to indigenous innovation, capacity development, and technological
-              sovereignty ensures that the country can independently collect,
+              sovereignty e
+              nsures that the country can independently collect,
               analyze, and operationalize spatial data to meet the demands of
               national security, economic growth, and sustainable development.
               As we look to the future, RESLARC remains steadfast in its mission
@@ -215,12 +207,21 @@ const About = () => {
               vision remains clear: a Nigeria that leads Africa, and Africa that
               thrives through geospatial intelligence. <br /> <br />
               <span className="font-semibold">
-              Dr. AA Usman
-              <br />
-              Founder & Chief Executive Officer
-              <br />
-              RESLARC Group
+                Dr. AA Usman
+                <br />
+                Founder & Chief Executive Officer
+                <br />
+                RESLARC Group
               </span>
+              <br />
+              <Link
+                href="https://dr-aausman.net/"
+                target="_blank"
+                className="inline-flex items-center gap-1.5 text-sm font-bold text-reslarc-blue hover:underline font-body"
+              >
+                Learn more about our Founder{" "}
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
             </p>
           </div>
         </div>
@@ -235,85 +236,85 @@ const About = () => {
             RESLARC CORE VALUES
           </span>
           <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
-              To develop and deploy advanced geospatial intelligence solutions,
-              mapping technologies, environmental intelligence systems, and
-              professional capacity development programs that support national
-              security, governance, infrastructure development, and economic
-              growth in Nigeria and across Africa.
-              <ol className="list-disc list-inside pt-2 space-y-3">
-                <li>
-                  <span className="font-semibold">
-                    Excellence{"     "}
-                    <span className="font-light italic">
-                      “Setting the Standard in Geospatial Intelligence”
-                    </span>
+            To develop and deploy advanced geospatial intelligence solutions,
+            mapping technologies, environmental intelligence systems, and
+            professional capacity development programs that support national
+            security, governance, infrastructure development, and economic
+            growth in Nigeria and across Africa.
+            <ol className="list-disc list-inside pt-2 space-y-3">
+              <li>
+                <span className="font-semibold">
+                  Excellence{"     "}
+                  <span className="font-light italic">
+                    “Setting the Standard in Geospatial Intelligence”
                   </span>
-                  <br />
-                  We pursue world-class professionalism, technical mastery, and
-                  operational precision, ensuring every project meets the
-                  highest standards.
-                </li>
-                <li>
-                  <span className="font-semibold">
-                    Integrity{"     "}
-                    <span className="font-light italic">
-                      “Trust Through Transparency”
-                    </span>
+                </span>
+                <br />
+                We pursue world-class professionalism, technical mastery, and
+                operational precision, ensuring every project meets the highest
+                standards.
+              </li>
+              <li>
+                <span className="font-semibold">
+                  Integrity{"     "}
+                  <span className="font-light italic">
+                    “Trust Through Transparency”
                   </span>
-                  <br />
-                  We act with uncompromising ethics, accountability, and
-                  transparency, earning the confidence of national institutions
-                  and partners.
-                </li>
-                <li>
-                  <span className="font-semibold">
-                    Innovation{"     "}
-                    <span className="font-light italic">
-                      “Pioneering Tomorrow’s Solutions”
-                    </span>
+                </span>
+                <br />
+                We act with uncompromising ethics, accountability, and
+                transparency, earning the confidence of national institutions
+                and partners.
+              </li>
+              <li>
+                <span className="font-semibold">
+                  Innovation{"     "}
+                  <span className="font-light italic">
+                    “Pioneering Tomorrow’s Solutions”
                   </span>
-                  <br />
-                  We continuously explore advanced technologies and creative
-                  analytical approaches, pushing the boundaries of GEOINT and
-                  spatial sciences.
-                </li>
-                <li>
-                  <span className="font-semibold">
-                    National Service{"      "}
-                    <span className="font-light italic">
-                      “Serving the Nation, Securing the Future”
-                    </span>
+                </span>
+                <br />
+                We continuously explore advanced technologies and creative
+                analytical approaches, pushing the boundaries of GEOINT and
+                spatial sciences.
+              </li>
+              <li>
+                <span className="font-semibold">
+                  National Service{"      "}
+                  <span className="font-light italic">
+                    “Serving the Nation, Securing the Future”
                   </span>
-                  <br />
-                  We dedicate our expertise to strengthening Nigeria’s security,
-                  governance, and sustainable development, making geospatial
-                  intelligence a strategic national asset.
-                </li>
-                <li>
-                  <span className="font-semibold">
-                    Collaboration{"     "}
-                    <span className="font-light italic">
-                      “Partnerships That Amplify Impact”
-                    </span>
+                </span>
+                <br />
+                We dedicate our expertise to strengthening Nigeria’s security,
+                governance, and sustainable development, making geospatial
+                intelligence a strategic national asset.
+              </li>
+              <li>
+                <span className="font-semibold">
+                  Collaboration{"     "}
+                  <span className="font-light italic">
+                    “Partnerships That Amplify Impact”
                   </span>
-                  <br />
-                  We cultivate synergistic relationships with government,
-                  academia, industry, and international organizations to
-                  maximize GEOINT effectiveness.
-                </li>
-                <li>
-                  <span className="font-semibold">
-                    Capacity Development{"     "}
-                    <span className="font-light italic">
-                      “Building Indigenous Expertise”
-                    </span>
+                </span>
+                <br />
+                We cultivate synergistic relationships with government,
+                academia, industry, and international organizations to maximize
+                GEOINT effectiveness.
+              </li>
+              <li>
+                <span className="font-semibold">
+                  Capacity Development{"     "}
+                  <span className="font-light italic">
+                    “Building Indigenous Expertise”
                   </span>
-                  <br />
-                  We invest in training, mentorship, and knowledge transfer,
-                  creating a critical mass of skilled geospatial intelligence
-                  professionals across Nigeria and Africa.
-                </li>
-              </ol>
+                </span>
+                <br />
+                We invest in training, mentorship, and knowledge transfer,
+                creating a critical mass of skilled geospatial intelligence
+                professionals across Nigeria and Africa.
+              </li>
+            </ol>
           </div>
         </div>
       </section>

@@ -159,7 +159,7 @@ const ServicesPage = () => {
                       href={sector.link}
                       className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline font-body"
                     >
-                      Learn More <ArrowRight className="w-3.5 h-3.5" />
+                      Contact Us <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   )}
                 </div>

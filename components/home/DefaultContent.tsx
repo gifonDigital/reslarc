@@ -39,18 +39,21 @@ const DefaultContent = () => (
               <p className="text-sm leading-relaxed font-sans text-muted-foreground">
                 {sub.description}
               </p>
-              <div className="mt-4 flex font-sans flex-wrap gap-2">
+              <div className="mt-1 pl-4 font-sans">
                 {sub.specializations.slice(0, 3).map((s) => (
-                  <span
+                  <ol
                     key={s}
-                    className="rounded-full py-1 text-[11px] font-medium"
+                    className="rounded-full list-disc text-[11px] font-medium"
                     style={{
                       backgroundColor: `${sub.color}10`,
                       color: sub.color,
                     }}
                   >
+                    <li>
+
                     {s}
-                  </span>
+                    </li>
+                  </ol>
                 ))}
               </div>
             </CardContent>
