@@ -55,12 +55,12 @@ const PartnersPage = () => {
                   <li>Elf Petroleum Nigeria Limited (EPNL)</li>
                   <li>
                     Nigerian National Petroleum Company (NNPC-now
-                    NNPcl)
+                    NNPCL)
                   </li>
                   <li>Federal Capital Development Authority</li>
                   <li>Bitumen Project Implementation Committee</li>
                   <li>Federal Ministry of Solid Minerals Development</li>
-                  <li>Office of the National Security Adviser (ONSAty</li>
+                  <li>Office of the National Security Adviser (ONSA)</li>
                   <li>
                     Office of The Secretary to the Federal Government of Nigeria
                   </li>

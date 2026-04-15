@@ -57,8 +57,7 @@ const ProjectsPage = () => {
         <div className="mx-auto max-w-7xl">
           <p className="mt-3 max-w-2xl text-muted-foreground">
             A comprehensive record of RESLARC's field projects, environmental
-            assessments, and mapping spanning over three
-            decades.
+            assessments, and mapping spanning over three decades.
           </p>
           <div className="relative mt-6 max-w-md">
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
@@ -128,16 +127,16 @@ const ProjectsPage = () => {
               Geospatial Intelligence (GEOINT) Projects & Centres
             </h2>
             <p className="mt-2 text-muted-foreground italic uppercase">
-             (Contracting & Consulting)
+              (Contracting & Consulting)
             </p>
           </div>
 
           {/* 1. GEOINT Centres */}
           <div className="mb-10 rounded-lg border border-border bg-card p-6">
             <h3 className="mb-4 text-lg font-semibold text-foreground">
-              1. Conceptualized, Designed and Built the Following GEOINT Centres
+              Conceptualized, Designed and Built the Following GEOINT Centres
             </h3>
-            <ul className="space-y-2 pl-4">
+            <div className="mx-auto max-w-7xl font-sans grid md:grid-cols-2 lg:grid-cols-2 gap-6 space-y-4">
               {[
                 "Defence Intelligence Agency",
                 "Nigeria Army Intelligence Corps",
@@ -145,23 +144,37 @@ const ProjectsPage = () => {
                 "Defence Space Administration",
                 "Independent National Electoral Commission",
               ].map((item, i) => (
-                <li
+                <div
                   key={i}
-                  className="flex items-center gap-3 text-muted-foreground"
+                  className="group rounded-lg border border-border bg-card p-5 transition-colors"
                 >
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-reslarc-gold/10 text-xs font-bold text-reslarc-gold">
-                    {String.fromCharCode(97 + i)}
-                  </span>
-                  {item}
-                </li>
+                  <div className="flex items-start gap-4">
+                    <div className="min-w-0 flex-1">
+                      <p className="font-medium leading-relaxed text-foreground">
+                        {item}
+                      </p>
+                      <div className="mt-2.5 flex flex-wrap flex-col gap-2">
+                        <Badge variant="outline" className="gap-1 font-normal">
+                          <Calendar className="h-3 w-3" />
+                          January 1995
+                        </Badge>
+
+                        <Badge variant="outline" className="gap-1 font-normal">
+                          <MapPin className="h-3 w-3" />
+                          Abuja.
+                        </Badge>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
 
           {/* 2. Training */}
           <div className="mb-10 rounded-lg border border-border bg-card p-6">
             <h3 className="mb-4 text-lg font-semibold text-foreground">
-              2. Trained and Mentored Officers and Men from the Following
+              Trained and Mentored Officers and Men from the Following
               Agencies in GEOINT
             </h3>
             <div className="grid gap-2 sm:grid-cols-2 pl-4">
@@ -197,7 +210,7 @@ const ProjectsPage = () => {
           {/* 3. International Excursions */}
           <div className="rounded-lg border border-border bg-card p-6">
             <h3 className="mb-4 text-lg font-semibold text-foreground">
-              3. Led Officers and Men to Annual GEOINT International Excursions
+              Led Officers and Men to Annual GEOINT International Excursions
               (DGI London & USA GEOINT)
             </h3>
             <div className="grid gap-2 sm:grid-cols-2 pl-4">
