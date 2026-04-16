@@ -143,6 +143,35 @@
   --color-reslarc-blue: #2060df;
 
   --radius: var(--radius);
+
+  /* Define the keyframes */
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes backscroll {
+    from {
+      transform: translateX(-50%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  /* Define the utility class */
+  --animate-scroll: scroll 40s linear infinite;
+  --animate-backscroll: backscroll 40s linear infinite;
+}
+.pause-on-hover:hover .animate-scroll {
+  animation-play-state: paused;
+}
+.pause-on-hover:hover .animate-backscroll {
+  animation-play-state: paused;
 }
 
 body {
