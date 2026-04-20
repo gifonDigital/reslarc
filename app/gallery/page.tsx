@@ -12,8 +12,9 @@ const categories = [
   "Field Work",
   "GEOINT Centres",
   "Events",
-  "Conservation",
+  "Certifications",
   "Training",
+  "Facility",
 ]
 
 const Gallery = () => {
@@ -51,7 +52,7 @@ const Gallery = () => {
                   RESLARC - Remote Sensing and Land Resources Consultant
                 </p>
                 <h1 className="font-[cooper] text-4xl font-bold leading-tight tracking-wide text-reslarc-gold  md:text-5xl lg:text-6xl">
-                  RESLARC News
+                  RESLARC Gallery
                 </h1>
               </motion.div>
             </AnimatePresence>
@@ -92,7 +93,12 @@ const Gallery = () => {
                   className="group overflow-hidden rounded-xl border border-border bg-card hover:shadow-lg transition-shadow block"
                 >
                   <div className="aspect-4/3 bg-muted flex items-center justify-center relative">
-                    <span className="text-4xl opacity-30">📷</span>
+                    <img
+                    src={item.photos[0].src}
+                    alt={item.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
                     <div className="absolute inset-0 flex items-center justify-center bg-foreground/0 group-hover:bg-foreground/10 transition-colors">
                       <Images className="h-6 w-6 text-foreground opacity-0 group-hover:opacity-70 transition-opacity" />
                     </div>

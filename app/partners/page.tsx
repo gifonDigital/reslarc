@@ -11,7 +11,6 @@ const clients = [
   { name: "Solid Minerals", logo: "/logos/mines1.jpeg", url: "" },
   { name: "Solid Minerals2", logo: "/logos/mines2.jpg", url: "" },
   { name: "ONSA", logo: "/logos/onsa.jpg", url: "" },
-  { name: "ONSA2", logo: "/logos/onsa2.webp", url: "" },
   { name: "Secretary", logo: "/logos/osgf.png", url: "" },
   { name: "Environment", logo: "/logos/env.jpg", url: "" },
   { name: "World Bank", logo: "/logos/world-bank.jpg", url: "" },
@@ -131,7 +130,7 @@ const PartnersPage = () => {
                 {[...clients, ...clients].map((client, index) => (
                   <div
                     key={index}
-                    className="flex items-center justify-center mx-6 md:w-60 md:h-40 w-40 h-20 grayscale hover:grayscale-0 transition-all duration-300"
+                    className="flex items-center justify-center mx-6 md:w-60 md:h-40 w-40 h-20 transition-all duration-300"
                   >
                     <a
                       href={client.url}
@@ -163,7 +162,7 @@ const PartnersPage = () => {
                 {[...clients, ...clients].map((client, index) => (
                   <div
                     key={index}
-                    className="flex items-center justify-center mx-6 md:w-60 md:h-40 w-40 h-20 grayscale hover:grayscale-0 transition-all duration-300"
+                    className="flex items-center justify-center mx-6 md:w-60 md:h-40 w-40 h-20 transition-all duration-300"
                   >
                     <a
                       href={client.url}

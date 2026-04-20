@@ -2,6 +2,7 @@
 
 import { useParams } from "next/navigation"
 import Link from "next/link"
+import Image from "next/image"
 import { galleryAlbums } from "@/data/galleryData"
 import { Badge } from "@/components/ui/badge"
 import { ArrowLeft, Calendar, MapPin, Images, X } from "lucide-react"
@@ -60,8 +61,13 @@ const GalleryAlbum = () => {
                 onClick={() => setSelectedPhoto(i)}
                 className="group overflow-hidden rounded-xl border border-border bg-card text-left hover:shadow-lg transition-shadow"
               >
-                <div className="aspect-4/3 bg-muted flex items-center justify-center">
-                  <span className="text-4xl opacity-20">📷</span>
+                <div className="aspect-4/3 bg-red-100 flex items-center justify-center">
+                    <img
+                    src={photo.src}
+                    alt={album.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
                 </div>
                 <div className="p-3">
                   <p className="text-xs text-muted-foreground group-hover:text-foreground transition-colors">{photo.caption}</p>
@@ -78,21 +84,15 @@ const GalleryAlbum = () => {
           className="fixed inset-0 z-50 flex items-center justify-center bg-background/90 backdrop-blur-sm"
           onClick={() => setSelectedPhoto(null)}
         >
+          
           <div
             className="relative mx-4 max-w-4xl w-full rounded-xl border border-border bg-card overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="aspect-video bg-muted flex items-center justify-center">
-              <span className="text-6xl opacity-20">📷</span>
-            </div>
-            <div className="p-4 flex items-center justify-between">
-              <p className="text-sm text-foreground">{album.photos[selectedPhoto].caption}</p>
-              <span className="text-xs text-muted-foreground">{selectedPhoto + 1} / {album.photos.length}</span>
-            </div>
-            <div className="absolute top-3 right-3">
+                        <div className="absolute top-3 right-3">
               <button
                 onClick={() => setSelectedPhoto(null)}
-                className="rounded-full bg-foreground/10 p-2 text-foreground hover:bg-foreground/20 transition-colors"
+                className="rounded-full bg-reslarc-gold p-2 text-foreground hover:bg-reslarc-gold/70 transition-colors"
               >
                 <X className="h-6 w-6" />
               </button>
@@ -100,7 +100,7 @@ const GalleryAlbum = () => {
             <div className="absolute inset-y-0 left-0 flex items-center">
               <button
                 onClick={() => setSelectedPhoto(selectedPhoto > 0 ? selectedPhoto - 1 : album.photos.length - 1)}
-                className="ml-2 rounded-full bg-foreground/10 p-2 text-foreground hover:bg-foreground/20 transition-colors"
+                className="ml-2 rounded-full bg-reslarc-gold p-2 text-foreground hover:bg-reslarc-gold/20 transition-colors"
               >
                 ‹
               </button>
@@ -108,11 +108,24 @@ const GalleryAlbum = () => {
             <div className="absolute inset-y-0 right-0 flex items-center">
               <button
                 onClick={() => setSelectedPhoto(selectedPhoto < album.photos.length - 1 ? selectedPhoto + 1 : 0)}
-                className="mr-2 rounded-full bg-foreground/10 p-2 text-foreground hover:bg-foreground/20 transition-colors"
+                className="mr-2 rounded-full bg-reslarc-gold p-2 text-foreground hover:bg-reslarc-gold/20 transition-colors"
               >
                 ›
               </button>
             </div>
+            <div className="aspect-video bg-red-400 flex items-center justify-center">
+              <img
+                    src={album.photos[selectedPhoto].src}
+                    alt={album.title}
+                    loading="lazy"
+                    className="h-full w-full object-contain"
+                  />
+            </div>
+            <div className="p-4 flex items-center justify-between">
+              {/* <p className="text-sm text-foreground">{album.photos[selectedPhoto].caption}</p> */}
+              <span className="text-xs text-muted-foreground">{selectedPhoto + 1} / {album.photos.length}</span>
+            </div>
+
           </div>
         </div>
       )}
