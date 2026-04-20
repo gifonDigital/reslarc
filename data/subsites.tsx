@@ -3,6 +3,7 @@ export interface SubSite {
   name: string
   tagline: string
   description: string
+  overview: string
   color: string
   features: { title: string; description: string }[]
   specializations: string[]
@@ -18,6 +19,7 @@ export const subsites: SubSite[] = [
     description:
       "The RESLARC Tiger Centre serves as the operational hub for advanced geospatial intelligence analysis and mission critical spatial analytics. The centre provides services in satellite imagery analysis, intelligence mapping, and operational geospatial support for government and security institutions.",
     color: "hsl(25 90% 50%)",
+    overview : "An elite advanced intelligence, training, and operational simulation center focused on building high-performance capabilities.",
     features: [
       {
         title: "Multimedia Galleries",
@@ -43,7 +45,7 @@ export const subsites: SubSite[] = [
       "Simulation & Scenario-Based Exercises",
       "Defence & Security Capacity Building",
     ],
-    navLinks: ["Overview", "What We Do", "Our Services"],
+    navLinks: ["Overview",],
     heroColor: "bg-black",
   },
   {
@@ -53,6 +55,7 @@ export const subsites: SubSite[] = [
     description:
       "RESLARC Academy is the unit that is responsible for delivering world-class Human Capacity Development in all our areas of Business and Service Industry.",
     color: "hsl(220 75% 50%)",
+    overview: "The knowledge and capacity development arm of RESLARC Group, delivering professional education and certification programs.",
     features: [
       {
         title: "Learning Management",
@@ -78,9 +81,6 @@ export const subsites: SubSite[] = [
     ],
     navLinks: [
       "Overview",
-      "Courses",
-      "Certification",
-      "Up-coming Workshops",
       "Gallery",
     ],
     heroColor: "bg-black",
@@ -93,6 +93,7 @@ export const subsites: SubSite[] = [
     description:
       "CAST-MP specializes in advanced spatial technologies, aerial mapping, geospatial infrastructure development, and precision mapping services.",
     color: "hsl(280 60% 50%)",
+    overview: "A specialized center for advanced geospatial technologies, mapping, and spatial data infrastructure.",
     features: [
       {
         title: "Document Repository",
@@ -112,7 +113,7 @@ export const subsites: SubSite[] = [
       },
     ],
     specializations: ["Advanced Mapping Systems", "Photogrammetry & LiDAR"],
-    navLinks: ["Overview", "What We Do", "Solutions"],
+    navLinks: ["Overview"],
     heroColor: "bg-black",
   },
   {
@@ -122,6 +123,7 @@ export const subsites: SubSite[] = [
     description:
       "RESLARC Data Lab focuses on advanced geospatial data analytics, artificial intelligence applications, and spatial data science. The lab develops innovative solutions for big data processing, predictive analytics, and intelligence driven decision support systems.",
     color: "hsl(190 80% 42%)",
+    overview: "A cutting edge data science and analytics hub focused on transforming data into actionable intelligence.",
     features: [
       {
         title: "Interactive Dashboards",
@@ -147,7 +149,7 @@ export const subsites: SubSite[] = [
       "Data Visualization Dashboards",
       "National Spatial Data Infrastructure (NSDI)",
     ],
-    navLinks: ["Overview", "Inquiries"],
+    navLinks: ["Overview"],
     heroColor: "bg-black",
   },
   {
@@ -157,6 +159,7 @@ export const subsites: SubSite[] = [
     description:
       "RESLARC BIO-ECO focuses on environmental intelligence, biodiversity monitoring, ecological assessments, and climate analysis. The company integrates geospatial technologies with environmental science to support sustainable development and conservation.",
     color: "hsl(145 65% 38%)",
+    overview: "Focused on environmental intelligence, biodiversity monitoring, and ecological sustainability solutions.",
     features: [
       {
         title: "Species Databases",
@@ -190,6 +193,7 @@ export const subsites: SubSite[] = [
     description:
       "RESLARC Cyber-Int provides capabilities in cyber intelligence, digital forensics, cyber threat analysis, and information security. The company supports organizations in strengthening cyber situational awareness and digital security infrastructures.",
     color: "hsl(350 70% 45%)",
+    overview: "A specialized unit delivering cyber intelligence, digital security, and cyber risk solutions.",
     features: [
       {
         title: "Threat Intelligence",
@@ -217,7 +221,7 @@ export const subsites: SubSite[] = [
       "Cybersecurity Architecture",
       "Critical Infrastructure Protection",
     ],
-    navLinks: ["Overview", "Inquiries"],
+    navLinks: ["Overview"],
     heroColor: "bg-black",
   },
   {
@@ -227,6 +231,7 @@ export const subsites: SubSite[] = [
     description:
       "RESLARC SpeedTechnologies provides technology engineering services, geospatial systems development, and digital infrastructure solutions.",
     color: "hsl(45 90% 48%)",
+    overview: "A technology innovation arm developing high-performance systems and digital platforms.",
     features: [
       {
         title: "Rapid Prototyping",
@@ -253,7 +258,7 @@ export const subsites: SubSite[] = [
       "Command & Control Systems",
       "Smart Platforms & Automation",
     ],
-    navLinks: ["Overview", "Research", "Join Us"],
+    navLinks: ["Overview"],
     heroColor: "bg-black",
   },
   {
@@ -263,6 +268,7 @@ export const subsites: SubSite[] = [
     description:
       "RESLARC Global Trade manages the international procurement, supply chain operations, and global partnerships of the RESLARC Group.",
     color: "hsl(170 60% 40%)",
+    overview: "Handles strategic trade intelligence, logistics, and international business facilitation.",
     features: [
       {
         title: "Trade Monitoring",
@@ -287,7 +293,7 @@ export const subsites: SubSite[] = [
       "Supply Chain Analytics",
       "Cross Border Business Advisory",
     ],
-    navLinks: ["Overview", "Our Services", "Work With Us"],
+    navLinks: ["Overview"],
     heroColor: "bg-black",
   },
   {
@@ -297,6 +303,7 @@ export const subsites: SubSite[] = [
     description:
       "RESLARC Energy focuses on geospatial intelligence applications in the energy sector, including oil and gas mapping, infrastructure monitoring, and environmental impact analysis.",
     color: "hsl(55 75% 50%)",
+    overview: "Focused on energy intelligence, resource mapping, and sustainable energy solutions.",
     features: [
       {
         title: "Solar Deployments",
@@ -322,7 +329,7 @@ export const subsites: SubSite[] = [
       "Renewable Energy Mapping",
       "Energy Risk Analysis",
     ],
-    navLinks: ["Overview", "Who Are We", "Inquiries"],
+    navLinks: ["Overview"],
     heroColor: "bg-black",
   },
 ]
