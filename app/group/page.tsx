@@ -1,9 +1,9 @@
 "use client"
 
 import { useState } from "react"
-import SubSiteNav from "@/toScale/SubSiteNav"
-import SubSiteContent from "./components/SubSiteContent"
 import FloatingNav from "@/components/FloatingNav"
+import SubSiteNav from "./components/SubSiteNav"
+import SubSiteContent from "./components/SubSiteContent"
 import GroupsHero from "./components/GroupsHero"
 
 const Groups = () => {
