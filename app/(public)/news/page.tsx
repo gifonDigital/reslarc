@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import Link from "next/link"
 import { Calendar, ArrowRight } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
+import { useState } from "react"
 
 const newsArticles = [
   {
@@ -22,41 +23,28 @@ const newsArticles = [
       "A landmark agreement to provide advanced environmental monitoring and assessment services for critical ecological zones across Nigeria.",
     image: "/placeholder.svg",
   },
-  {
-    title: "Academy Launches Advanced GEOINT Certification Programme",
-    date: "February 10, 2024",
-    category: "Education",
-    excerpt:
-      "The RESLARC Academy introduces a comprehensive certification programme in Geospatial Intelligence, designed for military, security, and civilian professionals.",
-    image: "/placeholder.svg",
-  },
-  {
-    title: "Data Lab Unveils Real-Time Environmental Dashboard",
-    date: "January 22, 2024",
-    category: "Technology",
-    excerpt:
-      "Our Data Lab team has developed a cutting-edge dashboard providing real-time environmental data visualization for stakeholders and researchers.",
-    image: "/placeholder.svg",
-  },
-  {
-    title: "RESLARC Hosts International Conservation Summit",
-    date: "January 5, 2024",
-    category: "Events",
-    excerpt:
-      "Leading experts from across the globe gathered at the RESLARC-hosted summit to discuss innovative approaches to wildlife conservation and habitat protection.",
-    image: "/placeholder.svg",
-  },
-  {
-    title: "Tiger Centre Reports Record Conservation Outcomes",
-    date: "December 18, 2023",
-    category: "Conservation",
-    excerpt:
-      "The Tiger Centre's annual report highlights significant achievements in species monitoring, habitat restoration, and community engagement programmes.",
-    image: "/placeholder.svg",
-  },
 ]
 
 const NewsPage = () => {
+    const [formData, setFormData] = useState({
+      title: '',
+      category: '',
+      excerpt: '',
+      image: '',
+      content: '',
+    });
+  
+    const handleSubmit = async (e: React.FormEvent) => {
+      e.preventDefault();
+  
+      const res = await fetch('/api/news', {
+        method: 'GET',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+    };
+
   return (
     <div>
       <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-reslarc-blue">
@@ -94,17 +82,33 @@ const NewsPage = () => {
         <section className="border-b border-border bg-muted/30 py-8">
           <div className="mx-auto max-w-7xl px-4 lg:px-8">
             <p className="mt-3 text-lg text-muted-foreground max-w-2xl">
-              Stay updated with the latest developments, announcements, and stories from across the RESLARC Group.
+              Stay updated with the latest developments, announcements, and
+              stories from across the RESLARC Group.
             </p>
             <div className="mt-6 flex gap-3">
               <Link href="/events">
-                <Badge variant="outline" className="cursor-pointer px-4 py-1.5 text-sm hover:bg-reslarc-gold hover:text-primary-foreground transition-colors">Events</Badge>
+                <Badge
+                  variant="outline"
+                  className="cursor-pointer px-4 py-1.5 text-sm hover:bg-reslarc-gold hover:text-primary-foreground transition-colors"
+                >
+                  Events
+                </Badge>
               </Link>
               <Link href="/media-resources">
-                <Badge variant="outline" className="cursor-pointer px-4 py-1.5 text-sm hover:bg-reslarc-gold hover:text-primary-foreground transition-colors">Media Resources</Badge>
+                <Badge
+                  variant="outline"
+                  className="cursor-pointer px-4 py-1.5 text-sm hover:bg-reslarc-gold hover:text-primary-foreground transition-colors"
+                >
+                  Media Resources
+                </Badge>
               </Link>
               <Link href="/gallery">
-                <Badge variant="outline" className="cursor-pointer px-4 py-1.5 text-sm hover:bg-reslarc-gold hover:text-primary-foreground transition-colors">Gallery</Badge>
+                <Badge
+                  variant="outline"
+                  className="cursor-pointer px-4 py-1.5 text-sm hover:bg-reslarc-gold hover:text-primary-foreground transition-colors"
+                >
+                  Gallery
+                </Badge>
               </Link>
             </div>
           </div>
@@ -113,7 +117,10 @@ const NewsPage = () => {
         <section className="mx-auto max-w-7xl px-4 py-12 lg:px-8">
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {newsArticles.map((article, i) => (
-              <article key={i} className="group overflow-hidden rounded-xl border border-border bg-card transition-shadow hover:shadow-lg">
+              <article
+                key={i}
+                className="group overflow-hidden rounded-xl border border-border bg-card transition-shadow hover:shadow-lg"
+              >
                 <div className="aspect-video bg-muted" />
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-3">
@@ -122,11 +129,18 @@ const NewsPage = () => {
                       <Calendar className="h-3 w-3" /> {article.date}
                     </span>
                   </div>
-                  <h3 className="text-lg font-semibold text-foreground group-hover:text-reslarc-gold transition-colors">{article.title}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground line-clamp-3">{article.excerpt}</p>
-                  <button className="mt-4 flex items-center gap-1 text-sm font-medium text-reslarc-gold hover:underline">
+                  <h3 className="text-lg font-semibold text-foreground group-hover:text-reslarc-gold transition-colors">
+                    {article.title}
+                  </h3>
+                  <p className="mt-2 text-sm text-muted-foreground line-clamp-3">
+                    {article.excerpt}
+                  </p>
+                  <Link
+                    href={`/news/${article.slug}`}
+                    className="mt-4 flex items-center gap-1 text-sm font-medium text-reslarc-gold hover:underline"
+                  >
                     Read More <ArrowRight className="h-3 w-3" />
-                  </button>
+                  </Link>
                 </div>
               </article>
             ))}
