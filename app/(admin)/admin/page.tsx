@@ -95,7 +95,7 @@ export default function AdminDashboard() {
   return (
     <div className="space-y-6">
       {/* Welcome Banner */}
-      <div className="rounded-xl bg-linear-to-r from-emerald-600 to-teal-600 p-6 text-white">
+      <div className="rounded-xl bg-reslarc-blue p-6 text-white">
         <h2 className="text-2xl font-bold">Welcome back, Admin! 👋</h2>
         <p className="mt-1 text-emerald-100">
           Here&apos;s what&apos;s happening with your website today.

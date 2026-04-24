@@ -1,25 +1,25 @@
 import Link from "next/link"
 import {
   LayoutDashboard,
-  Users,
   FileText,
   Image,
   Calendar,
-  Settings,
-  ChevronLeft,
-  ChevronRight,
+  Mailbox,
   LogOut,
   Home,
+  Newspaper,
+  Contact,
+  ToolCase
 } from "lucide-react"
-import { Button } from "@/components/ui/button"
 
 const adminNavItems = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/admin/users", label: "Users", icon: Users },
-  { href: "/admin/content", label: "Content", icon: FileText },
-  { href: "/admin/media", label: "Media", icon: Image },
+  { href: "/admin/news", label: "News", icon: Newspaper },
+  { href: "/admin/newsletter", label: "Newsletter", icon: Mailbox },
+  { href: "/admin/workshops", label: "Workshops", icon: ToolCase },
+  { href: "/admin/publications", label: "Publications", icon: Image },
   { href: "/admin/events", label: "Events", icon: Calendar },
-  { href: "/admin/settings", label: "Settings", icon: Settings },
+  { href: "/admin/contact", label: "Contact", icon: Contact },
 ]
 
 export default function AdminLayout({
@@ -79,40 +79,9 @@ export default function AdminLayout({
         {/* Top Header */}
         <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-gray-200 bg-white px-4 sm:px-6">
           <div className="flex items-center gap-4">
-            <button
-              type="button"
-              className="rounded-lg p-2 text-gray-600 hover:bg-gray-100 sm:hidden"
-            >
-              <span className="sr-only">Open sidebar</span>
-              <svg
-                className="h-6 w-6"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M4 6h16M4 12h16M4 18h16"
-                />
-              </svg>
-            </button>
             <h1 className="text-xl font-semibold text-gray-800">
               Admin Dashboard
             </h1>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="hidden items-center gap-3 sm:flex">
-              <div className="h-8 w-8 rounded-full bg-emerald-500 flex items-center justify-center">
-                <span className="text-sm font-medium text-white">A</span>
-              </div>
-              <div className="text-sm">
-                <p className="font-medium text-gray-800">Admin</p>
-                <p className="text-xs text-gray-500">admin@reslarc.org</p>
-              </div>
-            </div>
           </div>
         </header>
 
