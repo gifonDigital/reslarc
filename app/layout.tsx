@@ -1,10 +1,7 @@
 import type { Metadata } from "next"
+import "./globals.css"
 import { GeistSans } from 'geist/font/sans';
 import { Roboto } from "next/font/google";
-import "./globals.css"
-import { Providers } from "./providers"
-import Navbar from "@/components/home/navbar"
-import Footer from "@/components/home/Footer"
 import localFont from "next/font/local"
 
 const cooper = localFont({
@@ -23,19 +20,12 @@ export const metadata: Metadata = {
   title: "RESLARC",
   description: "Official RESLARC website",
 }
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${cooper.variable} ${GeistSans.variable} ${roboto.variable}`}>
+      <html lang="en" className={`${cooper.variable} ${GeistSans.variable} ${roboto.variable}`}>
       <body>
-        <Navbar />
-        <Providers>{children}</Providers>
-        <Footer />
+        {children}
       </body>
     </html>
-  )
+  );
 }
