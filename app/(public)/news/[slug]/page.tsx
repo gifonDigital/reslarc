@@ -5,14 +5,17 @@ import { notFound } from 'next/navigation';
 
 // Fetch specific article based on slug
 async function getArticle(slug: string) {
-  // In production, fetch this from your DB directly or via absolute API URL
-  // const article = await db.article.findUnique({ where: { slug } });
-  
-  // Placeholder logic for demonstration:
-  const res = await fetch(`${process.env.NEXT_PUBLIC_SITE_URL}/api/news`);
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL
+    ?? (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000');
+
+  const res = await fetch(`${baseUrl}/api/news`, {
+    next: { revalidate: 60 }, // Cache for 60s — remove if data changes frequently
+  });
+
   if (!res.ok) return null;
+
   const articles = await res.json();
-  return articles.find((a: any) => a.slug === slug);
+  return articles.find((a: any) => a.slug === slug) ?? null;
 }
 
 export default async function ArticlePage({ params }: { params: { slug: string } }) {

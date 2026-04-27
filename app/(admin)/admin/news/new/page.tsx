@@ -48,39 +48,68 @@ export default function CreateNewsPage() {
       </h1>
 
       <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="grid grid-cols-2 gap-6">
+        <div className="grid grid-cols-2 gap-6">
           <div className="space-y-2">
-            <label className="text-xs font-bold uppercase text-muted-foreground">Title</label>
+            <label className="text-xs font-bold uppercase text-muted-foreground">
+              Title
+            </label>
             <input
               required
               type="text"
               className="w-full p-3 border border-border focus:outline-none focus:ring-1 focus:ring-primary"
               value={formData.title}
-              onChange={(e) => setFormData({ ...formData, title: e.target.value })}
+              onChange={(e) =>
+                setFormData({ ...formData, title: e.target.value })
+              }
             />
           </div>
 
           <div className="space-y-2">
-            <label className="text-xs font-bold uppercase text-muted-foreground">Category</label>
+            <label className="text-xs font-bold uppercase text-muted-foreground">
+              Category
+            </label>
             <input
               required
               type="text"
               placeholder="e.g., Expansion, Partnership"
               className="w-full p-3 border border-border focus:outline-none focus:ring-1 focus:ring-primary"
               value={formData.category}
-              onChange={(e) => setFormData({ ...formData, category: e.target.value })}
+              onChange={(e) =>
+                setFormData({ ...formData, category: e.target.value })
+              }
             />
           </div>
+{/* 
+          <div className="space-y-2">
+            <label className="text-xs font-bold uppercase text-muted-foreground">
+              Image
+            </label>
+            <input
+              required
+              type="file"
+              accept="image/*"
+              placeholder="e.g., Expansion, Partnership"
+              className="w-full p-3 border border-border focus:outline-none focus:ring-1 focus:ring-primary"
+              value={formData.image}
+              onChange={(e) =>
+                setFormData({ ...formData, image: e.target.value })
+              }
+            />
+          </div> */}
         </div>
 
         <div className="space-y-2">
-          <label className="text-xs font-bold uppercase text-muted-foreground">Excerpt (Short Summary)</label>
+          <label className="text-xs font-bold uppercase text-muted-foreground">
+            Excerpt (Short Summary)
+          </label>
           <textarea
             required
             rows={3}
             className="w-full p-3 border border-border focus:outline-none focus:ring-1 focus:ring-primary resize-none"
             value={formData.excerpt}
-            onChange={(e) => setFormData({ ...formData, excerpt: e.target.value })}
+            onChange={(e) =>
+              setFormData({ ...formData, excerpt: e.target.value })
+            }
           />
         </div>
 
@@ -88,14 +117,16 @@ export default function CreateNewsPage() {
           <label className="text-xs font-bold uppercase text-muted-foreground">
             Full Content
           </label>
-          <div className="border border-border bg-white min-h-[300px] w-full overflow-hidden">
+          <SimpleEditor
+            onChange={(html) => setFormData({ ...formData, content: html })}
+            initialContent={formData.content}
+          />
+          <div
+          // className="border border-border bg-white min-h-75 w-full overflow-hidden"
+          >
             {/* Pass a callback function to the editor. 
                Ensure your SimpleEditor component accepts an 'onChange' prop.
             */}
-            <SimpleEditor
-              onChange={(html) => setFormData({ ...formData, content: html })}
-              initialContent={formData.content}
-            />
           </div>
         </div>
 

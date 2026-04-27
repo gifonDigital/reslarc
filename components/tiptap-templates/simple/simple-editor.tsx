@@ -277,6 +277,7 @@ export function SimpleEditor({ onChange, initialContent }: SimpleEditorProps) {
               onBack={() => setMobileView("main")}
             />
           )}
+          
         </Toolbar>
 
         <EditorContent
