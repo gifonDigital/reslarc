@@ -9,7 +9,13 @@ import { ArrowLeft, Calendar, MapPin, Images, X } from "lucide-react"
 import { useState } from "react"
 
 const GalleryAlbum = () => {
-  const { slug } = useParams()
+    const params = useParams()
+  const slug = params
+    ? Array.isArray(params.slug)
+      ? params.slug[0]
+      : params.slug
+    : null // fixes the const error
+  // const { slug } = useParams()
   const album = galleryAlbums.find((a) => a.slug === slug)
   const [selectedPhoto, setSelectedPhoto] = useState<number | null>(null)
 
