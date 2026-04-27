@@ -8,8 +8,10 @@ import {
   SatelliteDish,
   BrickWallShieldIcon,
   DatabaseZap,
-  School2
+  School2,
 } from "lucide-react"
+import { useState } from "react"
+import InquiryModal from "@/components/modals/ServiceModal"
 
 const sectors = [
   {
@@ -81,6 +83,15 @@ const sectors = [
 ]
 
 const ServicesPage = () => {
+  const [showModal, setShowModal] = useState(false)
+  const [activeService, setActiveService] = useState("")
+
+  // Handler to open modal with specific service context
+  const handleOpenInquiry = (serviceTitle: string) => {
+    setActiveService(serviceTitle)
+    setShowModal(true)
+  }
+
   return (
     <div>
       <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-reslarc-blue">
@@ -114,60 +125,65 @@ const ServicesPage = () => {
           </AnimatePresence>
         </div>
       </section>
-        
-        {/* Sectors Grid */}
-        <div className="container mx-auto px-4 lg:px-8 pt-12 flex flex-col items-center justify-center">
-          <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
-            RESLARC's STRATEGIC CAPABILITIES
-          </span>
-          <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
-            <p>
-              RESLARC provides a comprehensive range of capabilities across the geospatial intelligence and spatial technologies spectrum.
-            </p>
+
+      {/* Sectors Grid */}
+      <div className="container mx-auto px-4 lg:px-8 pt-12 flex flex-col items-center justify-center">
+        <span className="text-lg font-[cooper] text-reslarc-gold font-semibold tracking-[0.2em] uppercase mb-3 block">
+          RESLARC's STRATEGIC CAPABILITIES
+        </span>
+        <div className="text-muted-foreground text-justify font-body leading-relaxed text-base md:text-lg max-w-3xl">
+          <p>
+            RESLARC provides a comprehensive range of capabilities across the
+            geospatial intelligence and spatial technologies spectrum.
+          </p>
+        </div>
+      </div>
+
+      {/* Sectors Grid */}
+      <section className="py-12 lg:py-16">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
+            {sectors.map((sector) => (
+              <div
+                key={sector.title}
+                className="group p-6 border border-border rounded-4xl hover:border-primary/30 transition-colors flex flex-col"
+              >
+                <sector.icon
+                  className="w-8 h-8 text-reslarc-blue mb-4"
+                  strokeWidth={1.5}
+                />
+                <h3 className="font-[cooper] text-lg font-semibold text-foreground mb-3">
+                  {sector.title}
+                </h3>
+                <ul className="space-y-2 mb-6 flex-1">
+                  {sector.points.map((point, i) => (
+                    <li
+                      key={i}
+                      className="text-sm text-muted-foreground font-body leading-relaxed flex gap-2"
+                    >
+                      <span className="text-primary mt-1 shrink-0">•</span>
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+                {sector.link && (
+                  <button
+                    onClick={() => handleOpenInquiry(sector.title)}
+                    className="inline-flex w-fit items-center gap-1.5 text-sm font-medium text-primary hover:text-reslarc-gold transition-colors font-body group-hover:underline"
+                  >
+                    Contact Us <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                )}
+              </div>
+            ))}
           </div>
         </div>
-
-        {/* Sectors Grid */}
-        <section className="py-12 lg:py-16">
-          <div className="container mx-auto px-4 lg:px-8">
-            <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
-              {sectors.map((sector) => (
-                <div
-                  key={sector.title}
-                  className="group p-6 border border-border rounded-4xl hover:border-primary/30 transition-colors flex flex-col"
-                >
-                  <sector.icon
-                    className="w-8 h-8 text-reslarc-blue mb-4"
-                    strokeWidth={1.5}
-                  />
-                  <h3 className="font-[cooper] text-lg font-semibold text-foreground mb-3">
-                    {sector.title}
-                  </h3>
-                  <ul className="space-y-2 mb-6 flex-1">
-                    {sector.points.map((point, i) => (
-                      <li
-                        key={i}
-                        className="text-sm text-muted-foreground font-body leading-relaxed flex gap-2"
-                      >
-                        <span className="text-primary mt-1 shrink-0">•</span>
-                        <span>{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  {sector.link && (
-                    <Link
-                      href={sector.link}
-                      className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline font-body"
-                    >
-                      Contact Us <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
-                  )}
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
+      </section>
+      <InquiryModal
+        isOpen={showModal}
+        onClose={() => setShowModal(false)}
+        selectedService={activeService}
+      />
     </div>
   )
 }

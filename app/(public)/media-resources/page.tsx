@@ -2,26 +2,13 @@
 
 import { motion, AnimatePresence } from "framer-motion"
 import { Download, FileText, Image, Video, ExternalLink } from "lucide-react"
+import { useState } from "react"
+import SubscribeModal from "@/components/modals/SubscribeModal"
 
 const pressReleases = [
   {
-    title: "RESLARC Announces Expansion into Renewable Energy Sector",
-    date: "March 2024",
-    type: "Press Release",
-  },
-  {
-    title: "Partnership with Nelson Mandela Institution for AUST Development",
-    date: "February 2024",
-    type: "Press Release",
-  },
-  {
-    title: "Completion of Lagos-Kano Railway EIA Project",
-    date: "January 2024",
-    type: "Press Release",
-  },
-  {
-    title: "Academy Graduates First Cohort of GEOINT Specialists",
-    date: "December 2023",
+    title: "No Press Releases Available",
+    date: "Coming Soon",
     type: "Press Release",
   },
 ]
@@ -50,24 +37,15 @@ const brandAssets = [
 
 const publications = [
   {
-    title: "Annual Report 2023 – Conservation & Impact",
-    date: "2023",
-    pages: "48 pages",
-  },
-  { title: "GEOINT Capabilities Brochure", date: "2024", pages: "12 pages" },
-  {
-    title: "Environmental Services Portfolio",
-    date: "2024",
-    pages: "24 pages",
-  },
-  {
-    title: "Tiger Centre Research Findings Digest",
-    date: "2023",
-    pages: "36 pages",
+    title: "No Publications Available",
+    date: "Coming Soon",
+    pages: "loading...",
   },
 ]
 
 const MediaPage = () => {
+  const [showModal, setShowModal] = useState(false)
+
   return (
     <div>
       <section className="relative min-h-[50vh] flex items-center overflow-hidden bg-reslarc-blue">
@@ -127,8 +105,11 @@ const MediaPage = () => {
                     {item.date}
                   </span>
                 </div>
-                <button className="flex items-center gap-1 text-sm text-reslarc-gold hover:underline">
-                  Read <ExternalLink className="h-3 w-3" />
+                <button
+                  className="flex items-center gap-1 text-sm text-reslarc-gold hover:underline"
+                  onClick={() => setShowModal(true)}
+                >
+                  Newsletter Sign Up <ExternalLink className="h-3 w-3" />
                 </button>
               </div>
             ))}
@@ -140,7 +121,8 @@ const MediaPage = () => {
             Brand Assets
           </h2>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-            {brandAssets.map((asset, i) => (
+            Coming Soon...
+            {/* {brandAssets.map((asset, i) => (
               <div
                 key={i}
                 className="rounded-xl border border-border bg-card p-6 text-center hover:shadow-md transition-shadow"
@@ -156,7 +138,7 @@ const MediaPage = () => {
                   <Download className="h-3 w-3" /> Download
                 </button>
               </div>
-            ))}
+            ))} */}
           </div>
         </section>
 
@@ -177,14 +159,18 @@ const MediaPage = () => {
                     {pub.date} · {pub.pages}
                   </p>
                 </div>
-                <button className="text-xs font-medium text-reslarc-gold hover:underline flex items-center gap-1">
-                  <Download className="h-3 w-3" /> PDF
+                <button
+                  className="text-xs font-medium text-reslarc-gold hover:underline flex items-center gap-1"
+                  onClick={() => setShowModal(true)}
+                >
+                  <Download className="h-3 w-3" /> Newsltter Sign Up
                 </button>
               </div>
             ))}
           </div>
         </section>
       </main>
+      <SubscribeModal isOpen={showModal} onClose={() => setShowModal(false)} />
     </div>
   )
 }

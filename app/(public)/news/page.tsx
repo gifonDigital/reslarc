@@ -2,48 +2,47 @@
 
 import { motion, AnimatePresence } from "framer-motion"
 import Link from "next/link"
-import { Calendar, ArrowRight } from "lucide-react"
+import { Calendar, ArrowRight, Loader2 } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
-import { useState } from "react"
+import { useState, useEffect } from "react"
 
-const newsArticles = [
-  {
-    title: "RESLARC Expands Operations to West African Region",
-    date: "March 15, 2024",
-    category: "Expansion",
-    excerpt:
-      "RESLARC Group announces strategic expansion into key West African markets, strengthening its geospatial intelligence and environmental consulting capabilities across the region.",
-    image: "/placeholder.svg",
-  },
-  {
-    title: "New Partnership with Federal Ministry of Environment",
-    date: "February 28, 2024",
-    category: "Partnership",
-    excerpt:
-      "A landmark agreement to provide advanced environmental monitoring and assessment services for critical ecological zones across Nigeria.",
-    image: "/placeholder.svg",
-  },
-]
+// 1. Define an Interface for your News Article
+interface NewsArticle {
+  _id?: string
+  title: string
+  date: string
+  category: string
+  excerpt: string
+  slug: string
+  image?: string
+}
 
 const NewsPage = () => {
-    const [formData, setFormData] = useState({
-      title: '',
-      category: '',
-      excerpt: '',
-      image: '',
-      content: '',
-    });
-  
-    const handleSubmit = async (e: React.FormEvent) => {
-      e.preventDefault();
-  
-      const res = await fetch('/api/news', {
-        method: 'GET',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
-      });
+  // 2. Set up state for the articles and loading status
+  const [articles, setArticles] = useState<NewsArticle[]>([])
+  const [isLoading, setIsLoading] = useState(true)
 
-    };
+  // 3. Fetch data on component mount
+  useEffect(() => {
+    const fetchNews = async () => {
+      try {
+        const res = await fetch("/api/news", {
+          method: "GET",
+          cache: "no-store", // Ensure we get fresh data
+        })
+        if (res.ok) {
+          const data = await res.json()
+          setArticles(data)
+        }
+      } catch (error) {
+        console.error("Failed to load news:", error)
+      } finally {
+        setIsLoading(false)
+      }
+    }
+
+    fetchNews()
+  }, [])
 
   return (
     <div>
@@ -115,36 +114,10 @@ const NewsPage = () => {
         </section>
 
         <section className="mx-auto max-w-7xl px-4 py-12 lg:px-8">
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {newsArticles.map((article, i) => (
-              <article
-                key={i}
-                className="group overflow-hidden rounded-xl border border-border bg-card transition-shadow hover:shadow-lg"
-              >
-                <div className="aspect-video bg-muted" />
-                <div className="p-6">
-                  <div className="flex items-center gap-3 mb-3">
-                    <Badge variant="secondary">{article.category}</Badge>
-                    <span className="flex items-center gap-1 text-xs text-muted-foreground">
-                      <Calendar className="h-3 w-3" /> {article.date}
-                    </span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-foreground group-hover:text-reslarc-gold transition-colors">
-                    {article.title}
-                  </h3>
-                  <p className="mt-2 text-sm text-muted-foreground line-clamp-3">
-                    {article.excerpt}
-                  </p>
-                  <Link
-                    href={`/news/${article.slug}`}
-                    className="mt-4 flex items-center gap-1 text-sm font-medium text-reslarc-gold hover:underline"
-                  >
-                    Read More <ArrowRight className="h-3 w-3" />
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
+          {/* 4. Handle Loading State */}
+              <p className="col-span-full text-center py-10 text-muted-foreground">
+                  No news articles found. Check back later.
+                </p>
         </section>
       </main>
     </div>
