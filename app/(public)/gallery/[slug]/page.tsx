@@ -67,7 +67,7 @@ const GalleryAlbum = () => {
                 onClick={() => setSelectedPhoto(i)}
                 className="group overflow-hidden rounded-xl border border-border bg-card text-left hover:shadow-lg transition-shadow"
               >
-                <div className="aspect-4/3 bg-red-100 flex items-center justify-center">
+                <div className="aspect-4/3 bg-reslarc-gold flex items-center justify-center">
                     <img
                     src={photo.src}
                     alt={album.title}
@@ -119,7 +119,7 @@ const GalleryAlbum = () => {
                 ›
               </button>
             </div>
-            <div className="aspect-video bg-red-400 flex items-center justify-center">
+            <div className="aspect-video bg-reslarc-gold/40 flex items-center justify-center">
               <img
                     src={album.photos[selectedPhoto].src}
                     alt={album.title}
