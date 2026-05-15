@@ -306,7 +306,7 @@ export const galleryAlbums: GalleryAlbum[] = [
     title: "GIFON & RESLARC Capacity Building on Advanced GEOINT for DSA Staff",
     category: "Training",
     description:
-      "GIFON in collaboration with RESLARC conducts a Capacity Building on Advanced GEOINT for staff of the Directorate of Earth Observation, Defence Space Administration (DSA). HQ, DSA.",
+      "GIFON in collaboration with RESLARC conducts a Capacity Building on Advanced GEOINT for staff of the Directorate of Earth Observation, Defence Space Administration. HQ, DSA.",
     month: "April 2026",
     date: "16-29",
     location: "RESLARC GROUP, Asokoro, FCT, Nigeria",
