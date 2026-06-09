@@ -26,16 +26,39 @@ const NewsPage = () => {
   useEffect(() => {
     const fetchNews = async () => {
       try {
+        console.log("[News] Starting fetch from /api/news")
         const res = await fetch("/api/news", {
           method: "GET",
           cache: "no-store", // Ensure we get fresh data
         })
+
+        console.log(`[News] API response status: ${res.status}`)
+
         if (res.ok) {
-          const data = await res.json()
-          setArticles(data)
+          try {
+            const data = await res.json()
+            console.log(
+              `[News] Successfully parsed JSON. Article count: ${data.length}`,
+            )
+            console.log(`[News] Articles:`, data)
+            setArticles(Array.isArray(data) ? data : [])
+          } catch (parseError) {
+            console.error("[News] Failed to parse JSON response:", parseError)
+            setArticles([])
+          }
+        } else {
+          console.error(`[News] API returned error status: ${res.status}`)
+          try {
+            const errorData = await res.text()
+            console.error(`[News] Error response body:`, errorData)
+          } catch (e) {
+            console.error("[News] Could not read error response body")
+          }
+          setArticles([])
         }
       } catch (error) {
-        console.error("Failed to load news:", error)
+        console.error("[News] Network or other error during fetch:", error)
+        setArticles([])
       } finally {
         setIsLoading(false)
       }
@@ -115,9 +138,49 @@ const NewsPage = () => {
 
         <section className="mx-auto max-w-7xl px-4 py-12 lg:px-8">
           {/* 4. Handle Loading State */}
-              <p className="col-span-full text-center py-10 text-muted-foreground">
+          {isLoading ? (
+            <div className="flex flex-col items-center justify-center py-20 text-muted-foreground">
+              <Loader2 className="h-8 w-8 animate-spin mb-4" />
+              <p className="font-medium">Loading the latest updates...</p>
+            </div>
+          ) : (
+            <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {/* 5. Map through the fetched articles */}
+              {articles.length > 0 ? (
+                articles.map((article) => (
+                  <article
+                    key={article._id}
+                    className="group overflow-hidden rounded-xl border border-border bg-card transition-shadow hover:shadow-lg"
+                  >
+                    <div className="p-6">
+                      <div className="flex items-center gap-3 mb-3">
+                        <Badge variant="secondary">{article.category}</Badge>
+                        <span className="flex items-center gap-1 text-xs text-muted-foreground">
+                          <Calendar className="h-3 w-3" /> {article.date}
+                        </span>
+                      </div>
+                      <h3 className="text-lg font-semibold text-foreground group-hover:text-reslarc-gold transition-colors">
+                        {article.title}
+                      </h3>
+                      <p className="mt-2 text-sm text-muted-foreground line-clamp-3">
+                        {article.excerpt}
+                      </p>
+                      <Link
+                        href={`/news/${article.slug}`}
+                        className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-reslarc-gold hover:underline"
+                      >
+                        Read More <ArrowRight className="h-3 w-3" />
+                      </Link>
+                    </div>
+                  </article>
+                ))
+              ) : (
+                <p className="col-span-full text-center py-10 text-muted-foreground">
                   No news articles found. Check back later.
                 </p>
+              )}
+            </div>
+          )}
         </section>
       </main>
     </div>

@@ -9,10 +9,14 @@ async function getCollection() {
 
 export async function GET() {
   try {
+    console.log("[API] Starting GET /api/news")
     const collection = await getCollection()
+    console.log("[API] MongoDB collection obtained")
     const news = await collection.find({}).sort({ createdAt: -1 }).toArray()
+    console.log(`[API] Successfully fetched ${news.length} articles`)
     return NextResponse.json(news)
   } catch (error) {
+    console.error("[API] Error in GET /api/news:", error)
     return NextResponse.json({ error: "Failed to fetch news" }, { status: 500 })
   }
 }
